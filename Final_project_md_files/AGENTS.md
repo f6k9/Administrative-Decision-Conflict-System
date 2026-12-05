@@ -44,6 +44,15 @@ Documentation is developed incrementally. A future document name is a proposed l
 - Make uncertainty and missing information visible.
 - Require authorized human review before applying extracted organizational configuration updates.
 
+## Work only on explicit team requests
+
+- Work only on the changes the team explicitly requests. Prioritize revising existing project work for the final report and keep the approved scope fixed unless the team explicitly changes it.
+- Do not independently introduce or invent new features, requirements, workflows, technologies, documents, examples, or project content. Do not add unsolicited ideas or enhancements; discuss new ideas only when the team asks for them.
+- A request for an explanation, opinion, or suggestion authorizes an answer in the chat, not implementation or file changes. Wait for an explicit request before implementing a discussed idea.
+- Use only team-provided information and approved sources. If the requested work needs missing information or a new team decision, ask a specific clarification question and wait before doing the dependent work. Do not fill gaps with assumptions.
+- Limit edits to what is necessary for the requested change. The existing automatic tracking rules for files 08 and 09 record confirmed decisions and verified progress only; they do not authorize new project content or scope.
+- This rule takes precedence over any general instruction below to proactively propose new documents or other additions. Propose them only when the team requests suggestions or when clarification is required to complete their explicit request.
+
 ## Working rules
 
 - Inspect existing files before making changes.
