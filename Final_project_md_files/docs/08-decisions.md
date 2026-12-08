@@ -190,3 +190,67 @@
 - **Decision:** Commit messages should concisely describe the actual change without automatically including dates, times, or lists of filenames. Mention a filename only when it clarifies the description.
 - **Supersedes:** The date/time and changed-file naming option recorded in the earlier commit-message decision. Historical commits remain unchanged.
 - **Unchanged rule:** If the user supplies no commit message, ask for one and offer a descriptive suggestion; wait for their selection before committing.
+
+## 2026-12-03 — Restrict agent work to explicit team requests
+
+- **Decision:** Keep the approved scope fixed and focus on requested revisions for the final report. The agent must not independently invent or introduce new project content, features, requirements, technologies, documents, or unsolicited ideas.
+- **Authorization:** Discuss new ideas when the team asks; an explanation or suggestion request does not authorize implementation or file changes. Ask for missing information rather than guessing.
+- **Implementation:** Added the explicit-request rule to `AGENTS.md`. Existing automatic decision/progress tracking remains limited to confirmed decisions and verified work.
+
+## 2026-12-03 — Adopt the open-text draft-submission form
+
+- **Decision:** Adopt an open-text draft plus the essential review information: issuing position, actual coverage, intended action, and effective timing. Text may be entered/pasted or supplied through the already supported document uploads. Select the issuing position from configured organizational positions; confirm an action extracted from the draft.
+- **Timing:** State the start and the end or duration when applicable. If timing is not yet determined, state that explicitly and show its effect on the review; do not infer dates. An indefinite duration is not the same as missing timing.
+- **Boundaries:** Decision number, short title, personal issuer name, and formal wording are not prerequisites for starting review. Request supporting references or attachments when needed to understand the draft. The example used in the discussion is fictional and does not establish organizational rules.
+- **Reason:** Keep input flexible across organizations while collecting what permission, scope, and conflict checks need, without building a full decision-issuance form.
+- **Implementation:** Refined FR-05 and documented the approved form in Section 3.2.1 of `03-requirements.md`. This is a confirmed design decision, not completed software implementation. The writing guide was background for discussion, not a source of mandatory ITISAQ fields.
+
+## 2026-12-03 — Remove the separate intended-action field
+
+- **Decision:** Remove the intended-action field from the approved draft-submission form. The draft text itself expresses the intended action; users do not enter or confirm it as a separate form item.
+- **Current form:** Open draft text, issuing position, actual coverage, and effective timing (start and end/duration where applicable).
+- **Supersedes:** The separate intended-action item and action-confirmation step in the earlier form approval on 2026-12-03. Permission checks still assess the action expressed in the draft; unclear wording follows the existing clarification rule.
+- **Implementation:** Updated FR-05, Section 3.2.1, and the DR-03 description in `03-requirements.md`. Documentation change only.
+
+## 2026-12-05 — Confirm the Decision Author use cases
+
+- **Decision:** The Decision Author uses Sign In, Create, Edit, or Save Draft, Submit Draft for Review, and View Review History, Results, and Evidence.
+- **Revision history:** The author can open the draft revision associated with each previous review and compare versions manually. This supersedes the separate Compare Draft Revisions use case. FR-26 specifies access to the revision, results, and evidence.
+
+## 2026-12-05 — Confirm the remaining use cases
+
+- **Administrative Reviewer:** Keep Sign In, View Review History, Results, and Evidence, and Record Review Assessment. The assessment concerns the system findings and can record agreement, disagreement, or a request for more information.
+- **Configuration Administrator:** Keep manual editing and review of proposed updates as separate actions. Edit Organizational Configuration covers direct edits. Review and Confirm Proposed Configuration Update covers updates proposed from organizational documents.
+
+## 2026-12-05 — Simplify the draft review activity diagram
+
+- **Decision:** Use short activity labels. Route insufficient evidence and inconclusive analysis to one Review Inconclusive outcome that states the reason. Evidence sufficiency is still checked before conflict analysis.
+
+## 2026-12-05 — Separate the draft review and reviewer assessment sequences
+
+- **Decision:** Show draft submission and review separately from opening a saved review and optionally recording an assessment. The two scenarios share the Review ID.
+- **Outcomes:** Use one Review Inconclusive result for insufficient evidence or inconclusive analysis, consistent with the draft review activity diagram.
+
+## 2026-12-05 — Simplify the draft review sequence participants
+
+- **Decision:** Show the Decision Author, ITISAQ, and the Local Language Model as the three participants. Group permission and scope checks, reference retrieval, and result storage under ITISAQ. Show the model separately for conflict analysis.
+
+## 2026-12-05 — Simplify the reviewer assessment sequence
+
+- **Decision:** Show only the Administrative Reviewer and ITISAQ. Keep the access check, saved result and evidence, and optional assessment under the agreed reviewer workflow.
+
+## 2026-12-05 — Analyze retrieved passages directly after authorization
+
+- **Decision:** After permission and scope checks pass, ITISAQ retrieves relevant passages and sends the draft and passages directly to the local language model. The model returns a potential conflict, no conflict detected, or an inconclusive result due to insufficient evidence.
+- **Supersedes:** The separate evidence sufficiency check before invoking the model in the earlier draft review workflow.
+
+## 2026-12-06 — Adopt the final report through Section C as the project baseline
+
+- **Decision:** Use the latest team Word draft for Sections A–B and the latest team Markdown draft for Section C. The merged final report supersedes conflicting older material within these sections. Sections D onward remain pending.
+- **Workflow:** Follow Section C.4.2 on the evidence-sufficiency check before local model analysis. This supersedes the 2026-12-05 decision to send retrieved passages directly to the model when authorization passes. The details of that check and the matching design diagrams remain for Section D.
+- **Working model:** Section C.4.2 records Gemma as the working model selected after the team's local comparison. Fine-tuning feasibility remains open.
+
+## 2026-12-06 — Align Section C with direct model analysis
+
+- **Decision:** After permission and scope checks pass, ITISAQ sends the draft and retrieved passages directly to the local language model. The model reports an inconclusive result with a reason when evidence is insufficient.
+- **Supersedes:** The pre-analysis sufficiency check adopted in the previous baseline entry. Final Report C.4.2 and FR-09 now match the approved draft review sequence.

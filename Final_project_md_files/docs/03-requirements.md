@@ -4,9 +4,9 @@
 
 This document maintains the project requirements originally extracted from [Project Report I](../reports/report-1.md), together with the later user-confirmed refinements documented in [Project Report II, Questions 3 and 4](../reports/report-2.md). It describes intended behavior, not completed implementation or verified results. Existing requirement IDs are preserved.
 
-**Status:** Updated on 2026-11-04 to reflect the reviewed Report II draft. Report I section references remain attached to the original requirements; later additions and refinements are explicitly attributed to the user-confirmed Report II work. Numerical acceptance criteria and final implementation choices remain unresolved where stated.
+**Status:** Updated on 2026-12-03 to include the team-approved draft-submission form alongside the reviewed Report II requirements. Report I section references remain attached to the original requirements; later additions and refinements are explicitly attributed to the user-confirmed Report II work. Numerical acceptance criteria and final implementation choices remain unresolved where stated.
 
-Source columns citing section numbers refer to Report I unless a later source is explicitly identified. “Shall” defines an intended requirement, not evidence of implementation. The requirements document is the maintained specification; the report records the reviewed academic draft.
+Source columns citing section numbers refer to Report I unless a later source is explicitly identified. “Shall” defines an intended requirement, not evidence of implementation. The requirements document is the maintained specification. The [current final report through Section C](../reports/final-report.md) governs conflicting earlier requirements and design notes for the material it covers.
 
 ## 2. Users and responsibilities
 
@@ -26,7 +26,7 @@ The Decision Author need not hold the issuing position named in the draft. Autho
 
 | ID | Requirement | Report source |
 | --- | --- | --- |
-| FR-01 | The system shall maintain reviewed organizational units, positions, reporting relationships, permissions, and allowed scopes in a JSON configuration. | §1.2 objective 1; §2.2 |
+| FR-01 | The system shall maintain reviewed organizational units, positions, reporting relationships, permissions, and allowed scopes in a JSON configuration. Authorized Configuration Administrators shall be able to edit this configuration manually. | §1.2 objective 1; §2.2 |
 | FR-02 | The prototype shall distinguish decision-authoring, administrative-review, and configuration-administration responsibilities through a simplified access model, allowing one authorized user to hold multiple roles. | §2.3; later confirmed Report II §4.1.2 |
 | FR-03 | Permission and authority checks shall use explicitly configured organizational rules, including precedence, exceptions, and delegation where applicable. The configured rules shall determine authority relationships and recommended administrative responses. | §2.4 step 5; §4.2.3 |
 
@@ -35,11 +35,30 @@ The Decision Author need not hold the issuing position named in the draft. Autho
 | ID | Requirement | Report source |
 | --- | --- | --- |
 | FR-04 | The system shall accept draft administrative decisions in Arabic and English before issuance. | §1.2 objective 2; §2.2 |
-| FR-05 | Draft submission shall capture decision text, issuing position, intended action, actual coverage, and relevant dates. Extracted or suggested details shall be confirmed when needed. | §2.4 step 1 |
+| FR-05 | Draft submission shall capture decision text, issuing position, actual coverage, and relevant dates through the open-text form defined in Section 3.2.1. The intended action is expressed in the draft text, not entered in a separate field. Extracted or suggested details shall be confirmed when needed. | §2.4 step 1; form approved by the team on 2026-12-03 |
 | FR-06 | The system shall check whether the issuing position has permission to perform the intended action using explicit Python-based rules. | §1.2 objective 3; §2.4 step 2 |
 | FR-07 | The system shall check whether the draft falls within the issuing position's allowed scope. | §1.2 objective 3; §2.4 step 2 |
 | FR-08 | The system shall explain confirmed permission or scope failures and flag missing or ambiguous information for clarification. | §2.4 step 2 |
-| FR-09 | Permission and scope checks shall precede applicable-decision retrieval and semantic conflict analysis. Drafts that pass these checks shall proceed to those stages. | §2.2; §2.4 steps 2–4; later confirmed Report II §4.1.3 |
+| FR-09 | Permission and scope checks shall precede applicable-decision retrieval and semantic conflict analysis. For drafts that pass these checks, ITISAQ shall retrieve relevant passages and send them with the draft to the local language model. If the passages provide insufficient evidence, the model shall return an inconclusive result and explain why. | §2.2; §2.4 steps 2–4; Final Report C.4.2 |
+
+### 3.2.1 Team-approved draft-submission form
+
+Source: explicit team approval on 2026-12-03. This refines FR-05 and FR-24; it does not prescribe a universal administrative-decision template or add an issuance workflow.
+
+The form shall accept an open-text draft with the essential information needed by ITISAQ, rather than require the organization to use a fixed decision-writing template.
+
+| Field | Approved handling |
+| --- | --- |
+| Draft decision text | Required, provided through direct text entry/pasting or a supported document upload under Section 3.6. |
+| Issuing position | Required; selected from the organization's configured positions. This is the position whose authority is checked, not necessarily the submitting user's position. |
+| Actual coverage | Required; identify the organizational units, people, or activities covered by the draft. |
+| Effective timing | Specify the start and the end or duration, if applicable. A draft may explicitly state that timing is not yet determined; the system shall identify the resulting limitation on the review rather than invent dates. An indefinite duration is distinct from unknown timing. |
+
+The intended action shall be understood from the draft text; the form shall not require a separate intended-action field or a separate action-confirmation step. If the draft wording is unclear in a way that affects the check, request clarification under FR-08 rather than guess.
+
+A decision number, a short title, the issuer's personal name, and formal opening/closing wording shall not be prerequisites for starting draft review. Request a reference or attachment when understanding the particular draft depends on it. Required information need not be entered twice if it is available in the draft and confirmed when needed.
+
+The fictional weekly-report example used to explain the form is illustrative only; its positions, dates, and reporting rules are not project requirements or actual organizational configuration. This approval records intended behavior, not verified implementation.
 
 ### 3.3 Existing decisions and retrieval
 
@@ -78,7 +97,7 @@ Source: user-confirmed Report II Section 4.1.7 (2026-11-04). FR-23–FR-26 are l
 | FR-23 | The system shall allow authorized users to upload existing decisions and organizational documents through the interface. |
 | FR-24 | The system shall allow draft submission through direct text entry or pasting, and through document upload. |
 | FR-25 | The system shall record the Administrative Reviewer’s agreement, disagreement, or request for additional information alongside the original result and evidence. Disagreement and information requests shall include a reason. |
-| FR-26 | The system shall allow authorized users to save drafts, retrieve previous reviews, and compare draft revisions while preserving the results associated with each reviewed revision. |
+| FR-26 | The system shall allow authorized users to save drafts and open previous reviews, including the draft revision, results, and supporting evidence associated with each review. |
 
 Supported inputs shall be as follows:
 
@@ -158,7 +177,7 @@ The report identifies further specification and experiments as planned work. The
 | Missing information | Exact clarification routing and interface details. Agreement, disagreement, and Additional information required assessments with reasons have been confirmed. | §2.4; §2.5 |
 | Access and interface | Exact reviewer scopes, account provisioning, authentication implementation, interface framework, and screen/result layouts. Individual accounts, three roles, multiple-role assignment, and high-level record access are confirmed. | §2.3; §2.5; §5.3 |
 | Storage and retrieval | Database/local storage, embedding model, vector store, retrieval method, and configuration. | §3.2; §4.2.4–4.2.5; §5.3 |
-| Language model | Final model and configuration. Report I shortlisted Gemma (`gemma4:12b`) and Qwen (`qwen3.5:9b-q4_K_M`). The user later selected Gemma (`gemma4:12b`) as the provisional working model for Report II; suitability and fine-tuning feasibility remain unverified. | §5.2; §6.1 |
+| Language model | Final configuration and fine-tuning feasibility remain open. The team selected Gemma (`gemma4:12b`) as the working model after the local comparison reported in Final Report C.4.2. | Final Report C.4.2 |
 | Document processing | Specific extraction tools, supported layouts, and OCR/vision configuration. Upload formats are confirmed in Section 3.6; begin with text inputs, then scanned PDFs/images. | §2.4 process A; §5.3 |
 | Evaluation targets | Test dataset size, scoring rubrics, accuracy targets, response-time limits, and criteria for efficiency improvement. | §2.5; §4.2.7–4.2.8; §6 |
 
@@ -182,7 +201,7 @@ ITISAQ shall store and process the information needed for organizational authori
 | --- | --- | --- |
 | DR-01 | Organizational configuration | Reviewed organizational units, positions, reporting relationships, permissions, allowed scopes, and applicable authority rules, represented in JSON. |
 | DR-02 | Reference decisions and instructions | Document content, source references, actual coverage, effective dates, and status. Retrieved passages shall remain traceable to their source documents. |
-| DR-03 | Draft decisions | Draft text, Decision Author identity, issuing position, intended action, actual coverage, relevant dates, and identifiable revisions. |
+| DR-03 | Draft decisions | Draft text (including the intended action expressed in it), Decision Author identity, issuing position, actual coverage, relevant dates, and identifiable revisions. |
 | DR-04 | Review records | The reviewed draft revision, authorization results, potential-conflict findings, explanations, supporting passages and references, uncertainty, and missing information. |
 | DR-05 | Human assessments | Administrative Reviewer identity, agreement or disagreement with results, reasons, and requests for additional information. Assessments shall remain associated with the relevant review. |
 | DR-06 | Users and access | User identities, assigned system roles, and applicable access scopes. One authorized user may hold multiple roles. |
@@ -191,7 +210,7 @@ ITISAQ shall store and process the information needed for organizational authori
 
 **Draft storage and review history**
 
-Users shall be able to save drafts, return to previous reviews, and compare revisions. Each review shall remain linked to the draft revision it analyzed. Later revisions shall not overwrite the historical content, findings, evidence, or assessments needed to understand previous reviews.
+Users shall be able to save drafts and open previous reviews with their associated draft revisions. Each review shall remain linked to the draft revision it analyzed. Later revisions shall not overwrite the historical content, findings, evidence, or assessments needed to understand previous reviews.
 
 **Access to saved records**
 

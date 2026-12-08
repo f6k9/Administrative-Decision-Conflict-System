@@ -10,10 +10,10 @@ The system supports human reviewers. It does not issue or approve decisions.
 
 At the beginning of each new chat in this project, check which core files exist and read the following non-empty files in this order before starting the task:
 
-1. `README.md`
+1. `reports/final-report.md`, then `README.md`
 2. `docs/01-project-overview.md`
 3. `docs/02-problem-and-scope.md`
-4. `docs/03-requirements.md`
+4. The approved D.1 files linked under [Sources of truth](#sources-of-truth), then `docs/03-requirements.md` for earlier context.
 5. `docs/08-decisions.md`, then `docs/09-project-status.md`
 6. After this core reading, locate and read only the additional documents and sections needed for the user's current task. Use current file names and targeted heading searches to find them; do not read every Markdown file merely to build an inventory.
 
@@ -27,9 +27,17 @@ Documentation is developed incrementally. A future document name is a proposed l
 ## Sources of truth
 
 - Follow the user's explicit instructions for the current task.
-- Use approved requirements and confirmed design decisions as the project reference.
+- Use [the current final report](reports/final-report.md) as the project baseline through Section C. Its Sections A–B come from the latest team Word draft, and Section C comes from the latest team Markdown draft. Where they conflict with earlier notes or diagrams, follow the current report. Later explicit team decisions can supersede this baseline.
+- For Sections D onward, use prior artifacts only as reference until the team approves the relevant content.
+- Use the following files as the authoritative approved requirements for Section D.1. They take precedence over earlier requirements drafts.
+  - [Functional requirements](requirements/functional-requirements.md)
+  - [Non-functional requirements](requirements/non-functional-requirements.md)
+  - [Data requirements](requirements/data-requirements.md)
+  - [Hardware and software requirements](requirements/hardware-software-requirements.md)
+  - [Security requirements](requirements/security-requirements.md)
+  - [Other requirements](requirements/other-requirements.md)
 - Treat proposed ideas and undecided technologies as unconfirmed.
-- Treat academic reports as historical records of what was submitted.
+- Treat Reports I and II as historical records.
 - If documents conflict and the answer affects the task, explain the conflict and ask for clarification.
 
 ## Project boundaries

@@ -1,8 +1,28 @@
 # ITISAQ — Project Status
 
-Last updated: 2026-11-14
+Last updated: 2026-12-06
 
 ## Completed
+
+- Corrected Final Report C.4.2 in Word and Markdown and aligned FR-09 with the approved direct model analysis workflow.
+
+- Established the final report through Section C as the current project baseline. Combined the team Word draft (A–B) with the team Markdown draft (C) and aligned the requirements and agent instructions. Section D and later sections are pending.
+
+- Prepared the simplified Level 1 DFD with manual configuration edits, shorter flow labels, and the draft comparison label removed. Verified the three external entities, six processes, five stores, and twenty-two flows.
+
+- Updated and checked the draft review sequence for direct model analysis after authorization and retrieval. The earlier activity diagram still shows the separate evidence sufficiency check.
+
+- Prepared and checked simplified sequence diagrams for draft review (three participants) and reviewer assessment (two participants).
+
+- Prepared two sequence diagrams for the final report: Submit Draft for Review and View Review and Record Assessment. Matched review outcomes to the activity diagram.
+
+- Updated the Draft Decision Review activity diagram with shorter labels and a shared Review Inconclusive outcome. Checked the editable diagram and PNG.
+
+- Confirmed the four Decision Author use cases. Updated the editable final-report diagram draft and FR-26 to keep access to previous revisions and their review results. The Administrative Reviewer and Configuration Administrator use cases were also reviewed. Retained reviewer assessments and clarified manual configuration editing as a separate use case.
+
+- Documented the team-approved open-text draft-submission form in `03-requirements.md` and recorded the decision in `08-decisions.md`: essential review information, timing handling, and conditional supporting documents. Removed the separate intended-action field after the team clarified that the draft text supplies the action. This is documentation completion only.
+
+- Updated AGENTS.md to restrict work to explicit team requests, prevent unsolicited additions and scope expansion, and distinguish discussion from implementation authorization. Recorded the confirmed rule in 08-decisions.md.
 
 - Updated the agent instructions to ask the team for missing information and wait for answers before generating dependent work. Recorded the confirmed workflow rule in `08-decisions.md`.
 
@@ -71,7 +91,7 @@ Last updated: 2026-11-14
 - Inserted the supplied Level 1 Data Flow Diagram image and description into the Word report. Verified the image and text against the supplied material and checked the updated layout in Word.
 
 - Report II Questions 5 and 6 and the linked figures are ready for publication.
-- The Sequence and Class diagrams agree on the analysis inputs and the returned outcome and findings. The Class Diagram names the return type `AnalysisResult` and the sufficiency method `isSufficient(passages)`. The Sequence Diagram uses a descriptive return message and an evidence-sufficiency branch.
+- The Sequence and Class diagrams agree on the analysis inputs and the returned outcome and findings. The Class Diagram names the return type `AnalysisResult` and the sufficiency method `isSufficient(passages)`. Section C and the current sequence diagram send retrieved evidence directly to the model. Reconcile earlier design diagrams that show a separate sufficiency gate when working on Section D.
 - Resolve final data schemas, exact reviewer scopes/routing, account provisioning and authentication implementation, retention/deletion policies, interface/storage/retrieval/training-tool choices, and quantitative acceptance criteria during the relevant design/evaluation work.
 - Evaluate the provisional Gemma (`gemma4:12b`) model and fine-tuning feasibility on the initial local computer (Windows 11 Pro, AMD Ryzen 5 5600, 16 GB RAM, user-reported RTX 4070 SUPER). Record measured performance before defining minimum hardware or response-time guarantees. Training results have not been verified.
 - The desktop documentation folder remains outside Git; the publishing checkout is under the project workspace at `output/itisaq-repository`, with documentation inside `Final_project_md_files/`. Preserve both copies when synchronizing. The earlier task-branch publication remains historical, not the current branch policy.
