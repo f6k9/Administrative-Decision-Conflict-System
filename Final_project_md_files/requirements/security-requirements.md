@@ -4,9 +4,9 @@ The ITISAQ system shall protect organizational data, administrative decisions, a
 
 | ID | Category | Requirement |
 |---|---|---|
-| SR01 | Authentication | The system shall restrict access to authorized organizational accounts and support configurable authentication methods, automatic session termination after inactivity, and protection against repeated failed login attempts. |
-| SR02 | Authorization | The system shall enforce role-based access control, restrict users to their assigned permissions, and prevent deactivated accounts from accessing the system. |
-| SR03 | Encryption | The system shall encrypt sensitive data at rest and during transmission to protect it against unauthorized access. |
-| SR04 | Data Backup | The system shall support regular data backups and recovery in case of data loss or system failure. |
-| SR05 | Privacy | The system shall process organizational documents and perform AI analysis locally without transmitting them to external AI services. Data shall be isolated between organizations when deployed in a multi-organization environment. |
-| SR06 | Audit Logs | The system shall record user activities, administrative actions, and configuration changes, restrict access to audit logs, and prevent their direct modification or deletion by users. |
+| SR01 | Authentication | The system shall allow only authorized organizational users to sign in. |
+| SR02 | Authorization | The system shall restrict access to functions and data based on user roles. |
+| SR03 | Encryption | The system shall encrypt sensitive data at rest and in transit. |
+| SR04 | Data Backup | The system shall support data backup and restoration. |
+| SR05 | Privacy | The system shall process organizational documents and perform AI analysis locally. |
+| SR06 | Audit Logs | The system shall log key user and administrative actions. |

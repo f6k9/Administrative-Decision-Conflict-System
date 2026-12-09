@@ -278,3 +278,74 @@
 - **ER notation:** Cardinality is shown with 1 and M labels at each line end and the ratio on each relationship.
 - **DFD:** Level 1 simplified to four processes and four data stores, with Level 0 balanced to match.
 
+## 2026-12-09 — Adopt the simplified functional requirements
+
+- **Decision:** Approve the 32 concise functional requirements in D.1.1. Keep the existing identifiers and priorities for the retained requirements.
+- **Scope:** Remove sign-in method administration (FR02), decision archiving and archived-decision search (FR32), and role-based dashboards (FR33). Sign-in remains under FR01. SR01 retains its authentication controls and drops the configurable sign-in methods requirement.
+- **Supersedes:** The full 35-item functional requirements baseline recorded on 2026-12-08. The existing D.2 diagrams still need to be checked against the revised scope.
+
+## 2026-12-09 — Trim the D.1.2 scope and remove duplicate requirements
+
+- **Decision:** Remove scalability (NFR02) and remove the multi-organization data isolation clause from NFR04 and SR05. Retain role-based access control and local processing.
+- **Deduplication:** Remove NFR06, NFR08, and NFR10 from D.1.2. Session and failed-login controls remain in SR01. Accessibility and bilingual support remain in OR03 and OR04.
+- **Result:** D.1.2 contains 13 requirements. Retain the existing identifiers.
+
+## 2026-12-09 — Remove the duplicate encryption requirement from D.1.2
+
+- **Decision:** Remove NFR03 from the D.1.2 table. Encryption is documented under SR03 in D.1.5.
+- **Result:** D.1.2 contains 12 requirements with their existing identifiers.
+
+## 2026-12-09 — Simplify D.1.2 reliability and maintainability requirements
+
+- **Reliability:** Remove NFR11 from D.1.2. SR04 covers data backup and recovery. Limit NFR12 to retrying failed document processing or draft analysis.
+- **Maintainability:** Limit NFR13 to a modular architecture and NFR14 to documenting the source code and major system components.
+- **Result:** D.1.2 contains 11 requirements with their existing identifiers.
+
+## 2026-12-09 — Simplify NFR09
+
+- **Decision:** Limit NFR09 to clear error messages and user guidance. Remove progress indicators from this requirement.
+
+## 2026-12-09 — Narrow the D.1.2 requirements list
+
+- **Decision:** Remove the modular architecture requirement (NFR13) and the independent component testing requirement (NFR15). Limit NFR16 to accuracy in detecting potential conflicts.
+- **Result:** D.1.2 contains nine requirements with their existing identifiers.
+
+## 2026-12-09 — Remove NFR17 from D.1.2
+
+- **Decision:** Remove NFR17 from the non-functional requirements table.
+- **Result:** D.1.2 contains eight requirements with their existing identifiers.
+
+## 2026-12-09 — Approve and renumber the non-functional requirements
+
+- **Decision:** Approve the eight remaining D.1.2 requirements and number them sequentially from NFR01 through NFR08 in their existing order.
+- **Identifier mapping:** NFR01 → NFR01, NFR04 → NFR02, NFR05 → NFR03, NFR07 → NFR04, NFR09 → NFR05, NFR12 → NFR06, NFR14 → NFR07, NFR16 → NFR08.
+- **Scope:** The final report and the standalone requirements file use the approved numbering. Earlier decision entries refer to the identifiers in use when those entries were recorded.
+
+## 2026-12-09 — Simplify D.1.3 data requirements
+
+- **Decision:** Consolidate the inputs, outputs, and storage descriptions. Describe how storage needs will be estimated during testing and remove the requirement for growth in data volume.
+- **Formats:** Retain text, PDF, Word, organizational document images, and JSON configuration. Describe the local search index under storage.
+
+## 2026-12-09 — Approve the simplified D.1.4 hardware and software requirements
+
+- **Hardware:** Retain estimated minimum and recommended specifications. Use a recommended 1 TB SSD and validate the estimates through local model and document testing.
+- **Software:** List Python, Ollama, Gemma, a web browser, and an OCR tool to be selected. Keep development tools and the specific Gemma model tag out of the software requirements table.
+- **Deployment:** Describe development and testing on a personal computer and planned on-premises server deployment with browser access.
+
+## 2026-12-09 — Approve the simplified D.1.5 security requirements
+
+- **Decision:** Approve the concise wording for SR01–SR06, covering organizational sign-in, role-based access, encryption at rest and in transit, backup and restoration, local document processing and AI analysis, and audit logging of key actions.
+
+## 2026-12-09 — Trim the D.1.6 requirements table
+
+- **Decision:** Remove the Legal (OR02) and Internationalization (OR04) entries from D.1.6. Limit OR03 to keyboard navigation.
+- **Result:** D.1.6 contains OR01 (Regulatory) and OR03 (Accessibility).
+
+## 2026-12-09 — Restore the legal requirement in D.1.6
+
+- **Decision:** Replace OR03 (Accessibility) with OR02 (Legal) in D.1.6. Only authorized personnel shall approve and issue final decisions.
+- **Result:** The D.1.6 table contains OR01 (Regulatory) and OR02 (Legal).
+
+## 2026-12-09 — Approve the final D.1.6 requirements
+
+- **Decision:** Approve the current two requirements in D.1.6: OR01 (Regulatory) and OR02 (Legal).

@@ -1,44 +1,34 @@
 ### D.1.3 Data Requirements
 
-The ITISAQ system requires organizational data, administrative decision documents, and configuration information to perform authorization checks, retrieve relevant references, detect potential conflicts, and support administrative review.
+The ITISAQ system uses decision drafts, organizational data, and reference documents to check authorization, detect potential conflicts, and support administrative review.
 
 #### Inputs
 
-The system receives the following types of data:
-
-- Organizational user account information, roles, and access permissions.
-- Administrative decision drafts and their metadata, including the issuing authority, scope of application, and effective dates.
-- Organizational structures, departments, positions, and reporting relationships.
-- Administrative authority rules and permitted scopes.
-- Regulations, internal policies, and previous administrative decisions.
-- Organizational settings and system configuration.
+- User accounts, roles, and access permissions.
+- Decision drafts with the issuing authority, scope, and effective dates.
+- Organizational structure, authority rules, and configuration settings.
+- Regulations, internal policies, and previous decisions.
 
 #### Outputs
 
-The system produces the following outputs:
-
-- Authorization and organizational scope verification results.
-- Analysis summaries, detected conflicts, issue classifications, counts, and explanations.
-- Supporting evidence and relevant reference passages.
-- Identification of missing information and insufficient evidence.
-- Administrative review outcomes, including approval, rejection, and revision requests.
-- Current decision status within the system workflow.
+- Authorization and scope check results.
+- Analysis findings and supporting reference passages, including any information gaps.
+- Review outcomes and current decision status.
 
 #### Storage Needs
 
-The system requires local storage for user records, administrative decisions, organizational configurations, reference documents, the latest analysis results, administrative review records, vector embeddings, audit logs, and backup data. All stored data shall be protected against unauthorized access and unintended loss.
+The system stores user records, decisions, reference documents, organizational configuration, the latest analysis results, review records, and audit logs locally. It also maintains a local search index for reference retrieval.
 
 #### Data Volume
 
-The expected data volume depends on the organization's size, number of authorized users, frequency of administrative decisions, number of reference documents, and document sizes. The system shall accommodate increasing data volumes over time. Actual storage requirements shall be determined during implementation and testing.
+Storage needs depend on the number and size of draft and reference documents. The required capacity will be estimated during testing.
 
 #### Data Formats
 
 | Data Format | Purpose |
 |---|---|
-| Plain Text | Direct text input and extracted decision content. |
-| PDF (.pdf) | Administrative decisions and reference documents. |
-| Word (.docx) | Decision drafts and administrative documents. |
-| Images (PNG, JPG, JPEG) | Document images processed using OCR. |
-| JSON (.json) | Organizational structures, authority rules, and system configurations. |
-| Vector Embeddings | Numerical representations of text used for retrieval-augmented generation (RAG). |
+| Plain Text | Direct entry of decision drafts and text extracted from documents. |
+| PDF (.pdf) | Decision drafts, reference documents, and organizational documents. |
+| Word (.docx) | Decision drafts, reference documents, and organizational documents. |
+| Images (PNG, JPG, JPEG) | Organizational document images for text extraction. |
+| JSON (.json) | Organizational structures, authority rules, and system configuration. |

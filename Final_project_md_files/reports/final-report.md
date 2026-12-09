@@ -269,141 +269,115 @@ The following table defines the functional requirements of the ITISAQ system. Th
 
 | ID | Requirement | Priority |
 | --- | --- | --- |
-| FR01 | The system shall support authentication using organizational email and password, organizational username and password, or institutional Single Sign-On (SSO). | High |
-| FR02 | The system shall allow the Configuration Administrator to enable or disable supported authentication methods according to organizational policies. | High |
-| FR03 | The system shall restrict access to active organizational accounts explicitly authorized by the Configuration Administrator. | High |
-| FR04 | The system shall allow the Configuration Administrator to authorize users and assign or modify their roles, permissions, and organizational position, while preventing users from modifying their own permissions. | High |
-| FR05 | The system shall allow the Configuration Administrator to view, edit, search, and filter user records by name, email, username, role, and account status, as applicable. | Medium |
-| FR06 | The system shall allow the Configuration Administrator to deactivate and reactivate user accounts without deleting their associated records. | High |
-| FR07 | The system shall allow Decision Authors to enter administrative decision drafts manually or by copying and pasting text from external sources. The issuing position shall default to the author’s position and may be changed to another configured position. | High |
-| FR08 | The system shall allow Decision Authors to upload decision drafts in PDF, DOCX, and image formats and validate their format, size, and readability. | High |
-| FR09 | The system shall extract text from PDF and DOCX documents and use Optical Character Recognition (OCR) to extract text from scanned PDFs and images. | High |
-| FR10 | The system shall notify Decision Authors when file validation, uploading, or text extraction fails. | High |
-| FR11 | The system shall allow Decision Authors to preview and edit extracted text and shall require confirmation before initiating analysis. | High |
-| FR12 | The system shall analyze decision drafts for compliance with applicable regulations and internal policies and detect potential conflicts with regulations or previous decisions available within the system. | High |
-| FR13 | The system shall detect internal inconsistencies and contradictions within administrative decision drafts. | High |
-| FR14 | The system shall not start analysis until the draft text, issuing position, scope, and effective dates are provided, and shall validate decision structures against approved organizational templates, recording any violations as issues. | High |
-| FR15 | The system shall verify whether the issuing authority is authorized to issue the decision according to configured organizational authority rules. If not, it shall record an Authority Violation issue and shall not send the draft to the language model. | High |
-| FR16 | The system shall display an analysis summary and a categorized list of detected issues, including the total number of issues and the number within each category. | High |
-| FR17 | The system shall explain each detected issue and highlight its associated text where applicable. | High |
-| FR18 | The system shall display the relevant regulations, policies, or reference documents supporting detected issues where applicable. | High |
-| FR19 | The system shall allow Decision Authors to manually modify decision drafts and re-analyze the updated content. | High |
-| FR20 | The system shall allow Decision Authors to save drafts, resume editing later, and discard unsaved changes. | High |
-| FR21 | The system shall allow Decision Authors to submit decision drafts for administrative review after analyzing the current draft and confirming submission, with the corresponding latest analysis results automatically attached. | High |
-| FR22 | The system shall allow Decision Authors to submit drafts with unresolved detected issues and include additional notes for Administrative Reviewers. | High |
-| FR23 | The system shall prevent Decision Authors from modifying submitted drafts during review and allow them to withdraw their submissions before the review is completed. | High |
-| FR24 | The system shall provide Administrative Reviewers with a review queue and allow them to claim available decisions while preventing simultaneous claims of the same decision. | High |
-| FR25 | The system shall allow Administrative Reviewers to view submitted decision drafts, attached analysis results, detected issues, supporting evidence, and submission notes. | High |
-| FR26 | The system shall allow Administrative Reviewers to add general comments and comments associated with specific issues or sections of a decision draft. | High |
-| FR27 | The system shall allow Administrative Reviewers to mark detected issues as incorrect or not applicable without modifying the original analysis results. | High |
-| FR28 | The system shall allow Administrative Reviewers to approve, reject, or return decision drafts for revision and require justification when rejecting a decision or requesting revisions. | High |
-| FR29 | The system shall allow the Configuration Administrator to add, view, update, delete, deactivate, and categorize reference documents, including regulations, internal policies, and previous administrative decisions. | High |
-| FR30 | The system shall allow the Configuration Administrator to manage approved decision templates, administrative authority rules, and validation rules used during decision analysis. | High |
-| FR31 | The system shall track and display decision statuses, including Draft, Analyzed, Pending Review, Under Review, Revision Required, Approved, Rejected, Withdrawn, and Archived, and enforce valid status transitions according to user permissions. | High |
-| FR32 | The system shall support archiving completed decisions and allow authorized users to access and search archived decisions. | Medium |
-| FR33 | The system shall provide role-based dashboards that allow users to track authorized decisions, search and filter decisions by date and status, and view relevant statistics on decisions, statuses, and detected issues. | High |
-| FR34 | The system shall notify relevant users of decision status changes through in-app notifications and organizational email. | High |
-| FR35 | The system shall record authentication attempts, user management activities, decision activities, review actions, and configuration changes, including the responsible user when identifiable, action type, date, and time. It shall allow the Configuration Administrator to view, search, and filter audit logs while preventing all users from directly modifying or deleting them. | High |
+| FR01 | The system shall allow users to sign in. | High |
+| FR03 | The system shall restrict access to active, authorized organizational accounts. | High |
+| FR04 | The system shall allow the Configuration Administrator to authorize users and assign or update roles, permissions, and positions, while preventing users from changing their own permissions. | High |
+| FR05 | The system shall allow the Configuration Administrator to view, edit, search, and filter user records. | Medium |
+| FR06 | The system shall allow the Configuration Administrator to deactivate and reactivate accounts while retaining their records. | High |
+| FR07 | The system shall allow Decision Authors to enter draft text. | High |
+| FR08 | The system shall allow Decision Authors to upload drafts and shall validate the uploaded files. | High |
+| FR09 | The system shall extract text from digital and scanned documents. | High |
+| FR10 | The system shall notify Decision Authors when validation, upload, or text extraction fails. | High |
+| FR11 | The system shall let Decision Authors preview and edit extracted text and confirm it before analysis. | High |
+| FR12 | The system shall check drafts for compliance with applicable rules and for conflicts with existing decisions. | High |
+| FR13 | The system shall detect inconsistencies and contradictions within a draft. | High |
+| FR14 | The system shall require all mandatory draft fields before analysis and report any violations of the applicable template. | High |
+| FR15 | The system shall verify the issuer's authority and scope before draft analysis. | High |
+| FR16 | The system shall show an analysis summary and the detected issues. | High |
+| FR17 | The system shall explain each issue and highlight the relevant text when applicable. | High |
+| FR18 | The system shall show supporting references for detected issues when available. | High |
+| FR19 | The system shall allow Decision Authors to revise and reanalyze drafts. | High |
+| FR20 | The system shall allow Decision Authors to save drafts, resume editing, and discard unsaved changes. | High |
+| FR21 | The system shall allow Decision Authors to confirm submission for review after analysis and shall attach the latest results. | High |
+| FR22 | The system shall allow Decision Authors to submit drafts with unresolved issues and include notes for the reviewer. | High |
+| FR23 | The system shall lock submitted drafts during review and allow Decision Authors to withdraw them before review is complete. | High |
+| FR24 | The system shall provide a review queue and allow only one Administrative Reviewer to claim each decision at a time. | High |
+| FR25 | The system shall allow Administrative Reviewers to view submitted drafts and their analysis results. | High |
+| FR26 | The system shall allow Administrative Reviewers to add general comments or comment on a specific issue or section. | High |
+| FR27 | The system shall record reviewer marks of Incorrect or Not Applicable separately from the original analysis. | High |
+| FR28 | The system shall allow Administrative Reviewers to approve, reject, or return drafts for revision and require a reason for rejection or return. | High |
+| FR29 | The system shall allow the Configuration Administrator to manage reference documents. | High |
+| FR30 | The system shall allow the Configuration Administrator to manage decision templates, authority rules, and validation rules. | High |
+| FR31 | The system shall display decision statuses and enforce permitted status changes based on user permissions. | High |
+| FR34 | The system shall notify the relevant users when a decision status changes. | High |
+| FR35 | The system shall record system activity in an audit log. | High |
 
 #### D.1.2 Non-Functional Requirements (NFR)
 
-The following table defines the non-functional requirements of ITISAQ, covering performance, scalability, security, privacy, usability, accessibility, reliability, maintainability, testability, and analysis accuracy.
+The following table defines the non-functional requirements of ITISAQ, covering performance, security, privacy, usability, reliability, maintainability, and analysis accuracy.
 
 | ID | Requirement | Type |
 |---|---|---|
 | NFR01 | The system shall maintain acceptable response times during interface navigation, routine operations, document processing, text extraction, and AI-based decision analysis. | Performance |
-| NFR02 | The system shall maintain acceptable performance when supporting concurrent users and increasing numbers of users, administrative decisions, and reference documents. | Scalability |
-| NFR03 | The system shall encrypt sensitive data at rest and during transmission. | Security |
-| NFR04 | The system shall enforce role-based access control across all protected functions and data and ensure data isolation between organizations when deployed in a multi-organization environment. | Security |
-| NFR05 | The system shall perform document processing and AI analysis locally without transmitting organizational documents to external AI services. | Privacy |
-| NFR06 | The system shall automatically terminate inactive user sessions after a configured period and protect authentication against repeated failed login attempts. | Security |
-| NFR07 | The system shall provide a user-friendly, consistent, and responsive interface that adapts to different screen sizes and can be used without advanced technical knowledge. | Usability |
-| NFR08 | The system shall support Arabic and English interfaces, including right-to-left (RTL) and left-to-right (LTR) text directions. | Usability |
-| NFR09 | The system shall provide clear error messages, user guidance, and progress indicators during document processing and AI analysis. | Usability |
-| NFR10 | The system shall support accessibility through keyboard navigation, readable text, and appropriate color contrast. | Accessibility |
-| NFR11 | The system shall support regular data backups and recovery in case of data loss or system failure. | Reliability |
-| NFR12 | The system shall protect stored data against corruption and unintended loss and allow users to retry failed document processing or decision analysis operations. | Reliability |
-| NFR13 | The system shall use a modular architecture that supports component modification, future extensions, and local language model replacement without redesigning the entire system. | Maintainability |
-| NFR14 | The system's source code and major components shall be documented, and organizational settings and validation rules shall be configurable without modifying the source code. | Maintainability |
-| NFR15 | The system shall support independent testing of its major components. | Testability |
-| NFR16 | The system shall achieve acceptable accuracy in detecting potential conflicts, retrieving applicable reference documents and passages, and providing supporting evidence relevant to the detected issues. | Accuracy |
-| NFR17 | The system shall explicitly indicate uncertainty when available information or evidence is insufficient to reach a reliable conclusion. | Accuracy |
+| NFR02 | The system shall enforce role-based access control across all protected functions and data. | Security |
+| NFR03 | The system shall perform document processing and AI analysis locally without transmitting organizational documents to external AI services. | Privacy |
+| NFR04 | The system shall provide a user-friendly, consistent, and responsive interface that adapts to different screen sizes and can be used without advanced technical knowledge. | Usability |
+| NFR05 | The system shall provide clear error messages and user guidance. | Usability |
+| NFR06 | The system shall allow users to retry failed document processing or draft analysis. | Reliability |
+| NFR07 | The project shall document the source code and major system components. | Maintainability |
+| NFR08 | The system shall achieve acceptable accuracy in detecting potential conflicts. | Accuracy |
 
 #### D.1.3 Data Requirements
 
-The ITISAQ system requires organizational data, administrative decision documents, and configuration information to perform authorization checks, retrieve relevant references, detect potential conflicts, and support administrative review.
+The ITISAQ system uses decision drafts, organizational data, and reference documents to check authorization, detect potential conflicts, and support administrative review.
 
 ##### Inputs
 
-The system receives the following types of data:
-
-- Organizational user account information, roles, and access permissions.
-- Administrative decision drafts and their metadata, including the issuing authority, scope of application, and effective dates.
-- Organizational structures, departments, positions, and reporting relationships.
-- Administrative authority rules and permitted scopes.
-- Regulations, internal policies, and previous administrative decisions.
-- Organizational settings and system configuration.
+- User accounts, roles, and access permissions.
+- Decision drafts with the issuing authority, scope, and effective dates.
+- Organizational structure, authority rules, and configuration settings.
+- Regulations, internal policies, and previous decisions.
 
 ##### Outputs
 
-The system produces the following outputs:
-
-- Authorization and organizational scope verification results.
-- Analysis summaries, detected conflicts, issue classifications, counts, and explanations.
-- Supporting evidence and relevant reference passages.
-- Identification of missing information and insufficient evidence.
-- Administrative review outcomes, including approval, rejection, and revision requests.
-- Current decision status within the system workflow.
+- Authorization and scope check results.
+- Analysis findings and supporting reference passages, including any information gaps.
+- Review outcomes and current decision status.
 
 ##### Storage Needs
 
-The system requires local storage for user records, administrative decisions, organizational configurations, reference documents, the latest analysis results, administrative review records, vector embeddings, audit logs, and backup data. All stored data shall be protected against unauthorized access and unintended loss.
+The system stores user records, decisions, reference documents, organizational configuration, the latest analysis results, review records, and audit logs locally. It also maintains a local search index for reference retrieval.
 
 ##### Data Volume
 
-The expected data volume depends on the organization's size, number of authorized users, frequency of administrative decisions, number of reference documents, and document sizes. The system shall accommodate increasing data volumes over time. Actual storage requirements shall be determined during implementation and testing.
+Storage needs depend on the number and size of draft and reference documents. The required capacity will be estimated during testing.
 
 ##### Data Formats
 
 | Data Format | Purpose |
 |---|---|
-| Plain Text | Direct text input and extracted decision content. |
-| PDF (.pdf) | Administrative decisions and reference documents. |
-| Word (.docx) | Decision drafts and administrative documents. |
-| Images (PNG, JPG, JPEG) | Document images processed using OCR. |
-| JSON (.json) | Organizational structures, authority rules, and system configurations. |
-| Vector Embeddings | Numerical representations of text used for retrieval-augmented generation (RAG). |
+| Plain Text | Direct entry of decision drafts and text extracted from documents. |
+| PDF (.pdf) | Decision drafts, reference documents, and organizational documents. |
+| Word (.docx) | Decision drafts, reference documents, and organizational documents. |
+| Images (PNG, JPG, JPEG) | Organizational document images for text extraction. |
+| JSON (.json) | Organizational structures, authority rules, and system configuration. |
 
 #### D.1.4 Hardware/Software Requirements
 
 ##### Deployment Environment
 
-ITISAQ shall be developed and tested on a personal computer and designed for deployment on an on-premises server within the organization. Authorized users shall access the system through a web browser, while document processing, data storage, and AI analysis shall remain within the organization's local environment.
+ITISAQ is developed and tested on a personal computer, with planned deployment on an on-premises server that authorized users access through a web browser.
 
 ##### Hardware Requirements
-
-The following table presents the estimated minimum and recommended hardware specifications for running ITISAQ.
 
 | Component | Estimated Minimum | Estimated Recommended |
 |---|---|---|
 | CPU | 6-core processor | 8-core processor or higher |
 | RAM | 16 GB | 32 GB or higher |
 | GPU | NVIDIA GPU with 8 GB VRAM | NVIDIA GPU with 16 GB VRAM or higher |
-| Storage | 256 GB SSD | 1 TB NVMe SSD |
+| Storage | 256 GB SSD | 1 TB SSD |
 
-These specifications are preliminary estimates and may vary depending on the selected language model, document sizes, data volume, and number of concurrent users. Actual requirements shall be validated during system implementation and performance testing.
+These are preliminary estimates. The team will validate the specifications by testing the local model and representative documents.
 
 ##### Software Requirements
 
-| Component | Software | Description |
+| Component | Software | Purpose |
 |---|---|---|
-| Programming Language | Python | System development and component integration. |
-| LLM Runtime | Ollama | Local execution of language models. |
-| Local LLM | Gemma (`gemma4:12b`) | Currently selected model, subject to change based on future evaluation results. |
-| OCR | Not yet selected | A suitable OCR tool will be selected during implementation. |
-| Version Control | Git and GitHub | Source code management and team collaboration. |
-
-Specific software versions and additional tools will be determined during implementation according to compatibility and system requirements.
+| Programming Language | Python | Develop and integrate system components. |
+| LLM Runtime | Ollama | Run the language model locally. |
+| Local LLM | Gemma | Analyze decision drafts. |
+| Web Browser | Web browser | Access the application. |
+| OCR | Tool to be selected | Extract text from scanned documents. |
 
 #### D.1.5 Security Requirements
 
@@ -411,21 +385,19 @@ The ITISAQ system shall protect organizational data, administrative decisions, a
 
 | ID | Category | Requirement |
 |---|---|---|
-| SR01 | Authentication | The system shall restrict access to authorized organizational accounts and support configurable authentication methods, automatic session termination after inactivity, and protection against repeated failed login attempts. |
-| SR02 | Authorization | The system shall enforce role-based access control, restrict users to their assigned permissions, and prevent deactivated accounts from accessing the system. |
-| SR03 | Encryption | The system shall encrypt sensitive data at rest and during transmission to protect it against unauthorized access. |
-| SR04 | Data Backup | The system shall support regular data backups and recovery in case of data loss or system failure. |
-| SR05 | Privacy | The system shall process organizational documents and perform AI analysis locally without transmitting them to external AI services. Data shall be isolated between organizations when deployed in a multi-organization environment. |
-| SR06 | Audit Logs | The system shall record user activities, administrative actions, and configuration changes, restrict access to audit logs, and prevent their direct modification or deletion by users. |
+| SR01 | Authentication | The system shall allow only authorized organizational users to sign in. |
+| SR02 | Authorization | The system shall restrict access to functions and data based on user roles. |
+| SR03 | Encryption | The system shall encrypt sensitive data at rest and in transit. |
+| SR04 | Data Backup | The system shall support data backup and restoration. |
+| SR05 | Privacy | The system shall process organizational documents and perform AI analysis locally. |
+| SR06 | Audit Logs | The system shall log key user and administrative actions. |
 
 #### D.1.6 Other Requirements
 
 | ID | Type | Requirement |
 |---|---|---|
 | OR01 | Regulatory | The system shall support compliance with applicable organizational regulations, policies, and administrative procedures. |
-| OR02 | Legal | The system shall serve as a decision-support tool, with formal decision approval and issuance remaining the responsibility of authorized personnel. |
-| OR03 | Accessibility | The system shall support keyboard navigation, readable text, and appropriate color contrast. |
-| OR04 | Internationalization | The system shall support Arabic and English, including right-to-left (RTL) and left-to-right (LTR) text directions. |
+| OR02 | Legal | Only authorized personnel shall approve and issue final decisions. |
 
 ### D.2 Final System Design
 

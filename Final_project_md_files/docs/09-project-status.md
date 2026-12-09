@@ -1,8 +1,20 @@
 # ITISAQ — Project Status
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 ## Completed
+
+- Approved D.1.6 in the final report and standalone file with OR01 (Regulatory) and OR02 (Legal).
+
+- Approved and synchronized the six simplified D.1.5 security requirements in the final report and standalone security requirements file.
+
+- Approved and synchronized the simplified D.1.4 hardware and software requirements in the final report and standalone file. Hardware estimates are pending testing, and the OCR tool remains to be selected.
+
+- Simplified D.1.3 in the final report and standalone data requirements, covering inputs, outputs, local storage, estimated data volume, and supported formats.
+
+- Approved eight non-functional requirements in D.1.2 and numbered them NFR01 through NFR08 in the final report and standalone requirements file. SR03 covers encryption and SR04 covers backup and recovery. Removed the cross-organization isolation clause from the role-based access and privacy requirements.
+
+- Approved the simplified D.1.1 list of 32 functional requirements in the final report and standalone requirements file. Removed FR02, FR32, and FR33 and aligned SR01 with the revised authentication scope.
 
 - Completed final report Section D.1–D.2.6: added the approved requirements tables and the redrawn D.2 diagrams (use case, class, two sequence diagrams, ER, DFD Level 0 and Level 1, two flowcharts) with one explanation paragraph each to `reports/final-report.md`. Figures and editable draw.io sources are in `reports/figures/final-d2-*`. Updated FR04, FR07, FR14, and FR15 to match the confirmed design decisions.
 
@@ -69,6 +81,8 @@ Last updated: 2026-12-08
 - Recorded this documentation decision in `08-decisions.md`.
 
 ## Current work and next steps
+
+- Align the affected D.2 diagrams and descriptions with the revised functional requirements scope.
 
 - Write D.2.7 Network/Hardware Design, D.3 Design Justification, the Abstract, and Sections E–G of the final report.
 - Confirm with the team which DFD and ER diagram versions are final; the Word report uses the teammate's DFD figures.
