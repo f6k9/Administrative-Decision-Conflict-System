@@ -254,3 +254,27 @@
 
 - **Decision:** After permission and scope checks pass, ITISAQ sends the draft and retrieved passages directly to the local language model. The model reports an inconclusive result with a reason when evidence is insufficient.
 - **Supersedes:** The pre-analysis sufficiency check adopted in the previous baseline entry. Final Report C.4.2 and FR-09 now match the approved draft review sequence.
+
+## 2026-12-08 — Redraw the Section D.2 diagrams from the approved D.1
+
+- **Decision:** Redraw the use case, class, sequence, ER, data flow, and flowchart diagrams to match the approved D.1 requirements (FR01–FR35). Report II diagrams are no longer used as a reference.
+- **Removed:** The reviewer agree/disagree assessment (replaced by approve, reject, or return under FR28) and the organizational-document extraction flow (no D.1 requirement).
+- **Approval:** "Approved" means the review is complete; formal issuance stays outside ITISAQ (OR02).
+
+## 2026-12-08 — Stop before the language model when authority fails
+
+- **Decision:** If the issuer fails the authority and scope check, ITISAQ records an Authority Violation issue and does not send the draft to the local language model. FR15 updated.
+
+## 2026-12-08 — Required fields stop the analysis; issuing position defaults to the account
+
+- **Decision:** Analysis does not start until the draft text, issuing position, scope, and effective dates are provided. Template problems are recorded as issues and analysis continues. FR14 updated.
+- **Issuing position:** Defaults to the author's account position and can be changed to another configured position when drafting on someone's behalf. Users now have an organizational position. FR04 and FR07 updated; the ER and class diagrams include the position.
+- **Supersedes:** The earlier free choice of issuing position, while keeping the rule that the author need not hold the issuing position.
+
+## 2026-12-08 — Data design choices for D.2
+
+- **Decision:** Authority rules, validation rules, templates, and authentication settings are stored as JSON configuration, not database tables (D.1.3). Retrieval embeddings are kept in a separate vector index.
+- **Issue categories:** Conflict, Compliance, Internal Inconsistency, Missing Information, Template Violation, Authority Violation.
+- **ER notation:** Cardinality is shown with 1 and M labels at each line end and the ratio on each relationship.
+- **DFD:** Level 1 simplified to four processes and four data stores, with Level 0 balanced to match.
+

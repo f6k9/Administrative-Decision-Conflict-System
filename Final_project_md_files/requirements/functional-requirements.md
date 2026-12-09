@@ -11,18 +11,18 @@ The following table defines the functional requirements of the ITISAQ system. Th
 | FR01 | The system shall support authentication using organizational email and password, organizational username and password, or institutional Single Sign-On (SSO). | High |
 | FR02 | The system shall allow the Configuration Administrator to enable or disable supported authentication methods according to organizational policies. | High |
 | FR03 | The system shall restrict access to active organizational accounts explicitly authorized by the Configuration Administrator. | High |
-| FR04 | The system shall allow the Configuration Administrator to authorize users and assign or modify their roles and permissions, while preventing users from modifying their own permissions. | High |
+| FR04 | The system shall allow the Configuration Administrator to authorize users and assign or modify their roles, permissions, and organizational position, while preventing users from modifying their own permissions. | High |
 | FR05 | The system shall allow the Configuration Administrator to view, edit, search, and filter user records by name, email, username, role, and account status, as applicable. | Medium |
 | FR06 | The system shall allow the Configuration Administrator to deactivate and reactivate user accounts without deleting their associated records. | High |
-| FR07 | The system shall allow Decision Authors to enter administrative decision drafts manually or by copying and pasting text from external sources. | High |
+| FR07 | The system shall allow Decision Authors to enter administrative decision drafts manually or by copying and pasting text from external sources. The issuing position shall default to the author’s position and may be changed to another configured position. | High |
 | FR08 | The system shall allow Decision Authors to upload decision drafts in PDF, DOCX, and image formats and validate their format, size, and readability. | High |
 | FR09 | The system shall extract text from PDF and DOCX documents and use Optical Character Recognition (OCR) to extract text from scanned PDFs and images. | High |
 | FR10 | The system shall notify Decision Authors when file validation, uploading, or text extraction fails. | High |
 | FR11 | The system shall allow Decision Authors to preview and edit extracted text and shall require confirmation before initiating analysis. | High |
 | FR12 | The system shall analyze decision drafts for compliance with applicable regulations and internal policies and detect potential conflicts with regulations or previous decisions available within the system. | High |
 | FR13 | The system shall detect internal inconsistencies and contradictions within administrative decision drafts. | High |
-| FR14 | The system shall identify missing mandatory information and validate decision structures against approved organizational templates and requirements. | High |
-| FR15 | The system shall verify whether the issuing authority is authorized to issue the decision according to configured organizational authority rules. | High |
+| FR14 | The system shall not start analysis until the draft text, issuing position, scope, and effective dates are provided, and shall validate decision structures against approved organizational templates, recording any violations as issues. | High |
+| FR15 | The system shall verify whether the issuing authority is authorized to issue the decision according to configured organizational authority rules. If not, it shall record an Authority Violation issue and shall not send the draft to the language model. | High |
 | FR16 | The system shall display an analysis summary and a categorized list of detected issues, including the total number of issues and the number within each category. | High |
 | FR17 | The system shall explain each detected issue and highlight its associated text where applicable. | High |
 | FR18 | The system shall display the relevant regulations, policies, or reference documents supporting detected issues where applicable. | High |

@@ -1,6 +1,6 @@
 # ITISAQ — Final Report
 
-> Current working draft through Section C.
+> Current working draft through Section D.2.6.
 
 ## Section A. Project Definition & Planning
 
@@ -258,3 +258,239 @@ Table C.5 summarizes the main skills the project required.
 ### C.6 Summary of Methodology
 
 The team gathered information mainly through a targeted literature search, supported by analysis of existing research systems, local model testing, and supervisor feedback. It followed a hybrid methodology: sequential definition, research, requirements, and design phases in the first semester, with iterative revision of the design and an incremental implementation plan. The work developed skills in organizational rule modeling, retrieval, and local LLM evaluation, and feedback led to changes including a wider decision-preparation focus and a planned fine-tuning feasibility check. The design will be validated through separate testing of permission checks, retrieval, and conflict analysis on held-out Arabic and English cases.
+
+## Section D: Requirements & Final Design
+
+### D.1 Detailed Requirements
+
+#### D.1.1 Functional Requirements (FR)
+
+The following table defines the functional requirements of the ITISAQ system. These requirements specify the functionality that the system shall provide to its three user roles: Decision Author, Administrative Reviewer, and Configuration Administrator.
+
+| ID | Requirement | Priority |
+| --- | --- | --- |
+| FR01 | The system shall support authentication using organizational email and password, organizational username and password, or institutional Single Sign-On (SSO). | High |
+| FR02 | The system shall allow the Configuration Administrator to enable or disable supported authentication methods according to organizational policies. | High |
+| FR03 | The system shall restrict access to active organizational accounts explicitly authorized by the Configuration Administrator. | High |
+| FR04 | The system shall allow the Configuration Administrator to authorize users and assign or modify their roles, permissions, and organizational position, while preventing users from modifying their own permissions. | High |
+| FR05 | The system shall allow the Configuration Administrator to view, edit, search, and filter user records by name, email, username, role, and account status, as applicable. | Medium |
+| FR06 | The system shall allow the Configuration Administrator to deactivate and reactivate user accounts without deleting their associated records. | High |
+| FR07 | The system shall allow Decision Authors to enter administrative decision drafts manually or by copying and pasting text from external sources. The issuing position shall default to the author’s position and may be changed to another configured position. | High |
+| FR08 | The system shall allow Decision Authors to upload decision drafts in PDF, DOCX, and image formats and validate their format, size, and readability. | High |
+| FR09 | The system shall extract text from PDF and DOCX documents and use Optical Character Recognition (OCR) to extract text from scanned PDFs and images. | High |
+| FR10 | The system shall notify Decision Authors when file validation, uploading, or text extraction fails. | High |
+| FR11 | The system shall allow Decision Authors to preview and edit extracted text and shall require confirmation before initiating analysis. | High |
+| FR12 | The system shall analyze decision drafts for compliance with applicable regulations and internal policies and detect potential conflicts with regulations or previous decisions available within the system. | High |
+| FR13 | The system shall detect internal inconsistencies and contradictions within administrative decision drafts. | High |
+| FR14 | The system shall not start analysis until the draft text, issuing position, scope, and effective dates are provided, and shall validate decision structures against approved organizational templates, recording any violations as issues. | High |
+| FR15 | The system shall verify whether the issuing authority is authorized to issue the decision according to configured organizational authority rules. If not, it shall record an Authority Violation issue and shall not send the draft to the language model. | High |
+| FR16 | The system shall display an analysis summary and a categorized list of detected issues, including the total number of issues and the number within each category. | High |
+| FR17 | The system shall explain each detected issue and highlight its associated text where applicable. | High |
+| FR18 | The system shall display the relevant regulations, policies, or reference documents supporting detected issues where applicable. | High |
+| FR19 | The system shall allow Decision Authors to manually modify decision drafts and re-analyze the updated content. | High |
+| FR20 | The system shall allow Decision Authors to save drafts, resume editing later, and discard unsaved changes. | High |
+| FR21 | The system shall allow Decision Authors to submit decision drafts for administrative review after analyzing the current draft and confirming submission, with the corresponding latest analysis results automatically attached. | High |
+| FR22 | The system shall allow Decision Authors to submit drafts with unresolved detected issues and include additional notes for Administrative Reviewers. | High |
+| FR23 | The system shall prevent Decision Authors from modifying submitted drafts during review and allow them to withdraw their submissions before the review is completed. | High |
+| FR24 | The system shall provide Administrative Reviewers with a review queue and allow them to claim available decisions while preventing simultaneous claims of the same decision. | High |
+| FR25 | The system shall allow Administrative Reviewers to view submitted decision drafts, attached analysis results, detected issues, supporting evidence, and submission notes. | High |
+| FR26 | The system shall allow Administrative Reviewers to add general comments and comments associated with specific issues or sections of a decision draft. | High |
+| FR27 | The system shall allow Administrative Reviewers to mark detected issues as incorrect or not applicable without modifying the original analysis results. | High |
+| FR28 | The system shall allow Administrative Reviewers to approve, reject, or return decision drafts for revision and require justification when rejecting a decision or requesting revisions. | High |
+| FR29 | The system shall allow the Configuration Administrator to add, view, update, delete, deactivate, and categorize reference documents, including regulations, internal policies, and previous administrative decisions. | High |
+| FR30 | The system shall allow the Configuration Administrator to manage approved decision templates, administrative authority rules, and validation rules used during decision analysis. | High |
+| FR31 | The system shall track and display decision statuses, including Draft, Analyzed, Pending Review, Under Review, Revision Required, Approved, Rejected, Withdrawn, and Archived, and enforce valid status transitions according to user permissions. | High |
+| FR32 | The system shall support archiving completed decisions and allow authorized users to access and search archived decisions. | Medium |
+| FR33 | The system shall provide role-based dashboards that allow users to track authorized decisions, search and filter decisions by date and status, and view relevant statistics on decisions, statuses, and detected issues. | High |
+| FR34 | The system shall notify relevant users of decision status changes through in-app notifications and organizational email. | High |
+| FR35 | The system shall record authentication attempts, user management activities, decision activities, review actions, and configuration changes, including the responsible user when identifiable, action type, date, and time. It shall allow the Configuration Administrator to view, search, and filter audit logs while preventing all users from directly modifying or deleting them. | High |
+
+#### D.1.2 Non-Functional Requirements (NFR)
+
+The following table defines the non-functional requirements of ITISAQ, covering performance, scalability, security, privacy, usability, accessibility, reliability, maintainability, testability, and analysis accuracy.
+
+| ID | Requirement | Type |
+|---|---|---|
+| NFR01 | The system shall maintain acceptable response times during interface navigation, routine operations, document processing, text extraction, and AI-based decision analysis. | Performance |
+| NFR02 | The system shall maintain acceptable performance when supporting concurrent users and increasing numbers of users, administrative decisions, and reference documents. | Scalability |
+| NFR03 | The system shall encrypt sensitive data at rest and during transmission. | Security |
+| NFR04 | The system shall enforce role-based access control across all protected functions and data and ensure data isolation between organizations when deployed in a multi-organization environment. | Security |
+| NFR05 | The system shall perform document processing and AI analysis locally without transmitting organizational documents to external AI services. | Privacy |
+| NFR06 | The system shall automatically terminate inactive user sessions after a configured period and protect authentication against repeated failed login attempts. | Security |
+| NFR07 | The system shall provide a user-friendly, consistent, and responsive interface that adapts to different screen sizes and can be used without advanced technical knowledge. | Usability |
+| NFR08 | The system shall support Arabic and English interfaces, including right-to-left (RTL) and left-to-right (LTR) text directions. | Usability |
+| NFR09 | The system shall provide clear error messages, user guidance, and progress indicators during document processing and AI analysis. | Usability |
+| NFR10 | The system shall support accessibility through keyboard navigation, readable text, and appropriate color contrast. | Accessibility |
+| NFR11 | The system shall support regular data backups and recovery in case of data loss or system failure. | Reliability |
+| NFR12 | The system shall protect stored data against corruption and unintended loss and allow users to retry failed document processing or decision analysis operations. | Reliability |
+| NFR13 | The system shall use a modular architecture that supports component modification, future extensions, and local language model replacement without redesigning the entire system. | Maintainability |
+| NFR14 | The system's source code and major components shall be documented, and organizational settings and validation rules shall be configurable without modifying the source code. | Maintainability |
+| NFR15 | The system shall support independent testing of its major components. | Testability |
+| NFR16 | The system shall achieve acceptable accuracy in detecting potential conflicts, retrieving applicable reference documents and passages, and providing supporting evidence relevant to the detected issues. | Accuracy |
+| NFR17 | The system shall explicitly indicate uncertainty when available information or evidence is insufficient to reach a reliable conclusion. | Accuracy |
+
+#### D.1.3 Data Requirements
+
+The ITISAQ system requires organizational data, administrative decision documents, and configuration information to perform authorization checks, retrieve relevant references, detect potential conflicts, and support administrative review.
+
+##### Inputs
+
+The system receives the following types of data:
+
+- Organizational user account information, roles, and access permissions.
+- Administrative decision drafts and their metadata, including the issuing authority, scope of application, and effective dates.
+- Organizational structures, departments, positions, and reporting relationships.
+- Administrative authority rules and permitted scopes.
+- Regulations, internal policies, and previous administrative decisions.
+- Organizational settings and system configuration.
+
+##### Outputs
+
+The system produces the following outputs:
+
+- Authorization and organizational scope verification results.
+- Analysis summaries, detected conflicts, issue classifications, counts, and explanations.
+- Supporting evidence and relevant reference passages.
+- Identification of missing information and insufficient evidence.
+- Administrative review outcomes, including approval, rejection, and revision requests.
+- Current decision status within the system workflow.
+
+##### Storage Needs
+
+The system requires local storage for user records, administrative decisions, organizational configurations, reference documents, the latest analysis results, administrative review records, vector embeddings, audit logs, and backup data. All stored data shall be protected against unauthorized access and unintended loss.
+
+##### Data Volume
+
+The expected data volume depends on the organization's size, number of authorized users, frequency of administrative decisions, number of reference documents, and document sizes. The system shall accommodate increasing data volumes over time. Actual storage requirements shall be determined during implementation and testing.
+
+##### Data Formats
+
+| Data Format | Purpose |
+|---|---|
+| Plain Text | Direct text input and extracted decision content. |
+| PDF (.pdf) | Administrative decisions and reference documents. |
+| Word (.docx) | Decision drafts and administrative documents. |
+| Images (PNG, JPG, JPEG) | Document images processed using OCR. |
+| JSON (.json) | Organizational structures, authority rules, and system configurations. |
+| Vector Embeddings | Numerical representations of text used for retrieval-augmented generation (RAG). |
+
+#### D.1.4 Hardware/Software Requirements
+
+##### Deployment Environment
+
+ITISAQ shall be developed and tested on a personal computer and designed for deployment on an on-premises server within the organization. Authorized users shall access the system through a web browser, while document processing, data storage, and AI analysis shall remain within the organization's local environment.
+
+##### Hardware Requirements
+
+The following table presents the estimated minimum and recommended hardware specifications for running ITISAQ.
+
+| Component | Estimated Minimum | Estimated Recommended |
+|---|---|---|
+| CPU | 6-core processor | 8-core processor or higher |
+| RAM | 16 GB | 32 GB or higher |
+| GPU | NVIDIA GPU with 8 GB VRAM | NVIDIA GPU with 16 GB VRAM or higher |
+| Storage | 256 GB SSD | 1 TB NVMe SSD |
+
+These specifications are preliminary estimates and may vary depending on the selected language model, document sizes, data volume, and number of concurrent users. Actual requirements shall be validated during system implementation and performance testing.
+
+##### Software Requirements
+
+| Component | Software | Description |
+|---|---|---|
+| Programming Language | Python | System development and component integration. |
+| LLM Runtime | Ollama | Local execution of language models. |
+| Local LLM | Gemma (`gemma4:12b`) | Currently selected model, subject to change based on future evaluation results. |
+| OCR | Not yet selected | A suitable OCR tool will be selected during implementation. |
+| Version Control | Git and GitHub | Source code management and team collaboration. |
+
+Specific software versions and additional tools will be determined during implementation according to compatibility and system requirements.
+
+#### D.1.5 Security Requirements
+
+The ITISAQ system shall protect organizational data, administrative decisions, and user information through authentication, authorization, encryption, data backup, and privacy mechanisms.
+
+| ID | Category | Requirement |
+|---|---|---|
+| SR01 | Authentication | The system shall restrict access to authorized organizational accounts and support configurable authentication methods, automatic session termination after inactivity, and protection against repeated failed login attempts. |
+| SR02 | Authorization | The system shall enforce role-based access control, restrict users to their assigned permissions, and prevent deactivated accounts from accessing the system. |
+| SR03 | Encryption | The system shall encrypt sensitive data at rest and during transmission to protect it against unauthorized access. |
+| SR04 | Data Backup | The system shall support regular data backups and recovery in case of data loss or system failure. |
+| SR05 | Privacy | The system shall process organizational documents and perform AI analysis locally without transmitting them to external AI services. Data shall be isolated between organizations when deployed in a multi-organization environment. |
+| SR06 | Audit Logs | The system shall record user activities, administrative actions, and configuration changes, restrict access to audit logs, and prevent their direct modification or deletion by users. |
+
+#### D.1.6 Other Requirements
+
+| ID | Type | Requirement |
+|---|---|---|
+| OR01 | Regulatory | The system shall support compliance with applicable organizational regulations, policies, and administrative procedures. |
+| OR02 | Legal | The system shall serve as a decision-support tool, with formal decision approval and issuance remaining the responsibility of authorized personnel. |
+| OR03 | Accessibility | The system shall support keyboard navigation, readable text, and appropriate color contrast. |
+| OR04 | Internationalization | The system shall support Arabic and English, including right-to-left (RTL) and left-to-right (LTR) text directions. |
+
+### D.2 Final System Design
+
+#### D.2.1 Use Case Diagram
+
+![Figure D.1: Use Case Diagram](figures/final-d2-use-case.svg)
+
+Figure D.1: Use Case Diagram
+
+The Use Case Diagram of ITISAQ defines the functional boundary of the system and identifies three actors: the Decision Author, the Administrative Reviewer, and the Configuration Administrator. All three actors share Sign In, while the author and reviewer also share View Dashboard and Decisions and View Notifications. Within Draft Authoring, the author can Create, Edit, or Save Draft, Analyze Draft and View Issues, Submit Draft for Review, and Withdraw Submission, with Upload Draft Document and Add Notes for Reviewer modeled as <<extend>> relationships. Within Administrative Review, the reviewer can View Review Queue and Claim Decision, Review Submitted Decision, and Approve, Reject, or Return for Revision, while Add Comments and Mark Issue as Incorrect or Not Applicable extend the review. Within Configuration Management, the administrator manages users and roles, reference documents, and templates and rules, and can view the audit logs.
+
+#### D.2.2 Class Diagram
+
+![Figure D.2: Class Diagram](figures/final-d2-class-diagram.svg)
+
+Figure D.2: Class Diagram
+
+The Class Diagram of ITISAQ shows the main classes of the system and the relationships between them. User represents every system account and holds the user's roles and position, and it is linked to the decisions it authors, the reviews it performs, and the notifications it receives. Decision is the central class and owns its UploadedFile and its AnalysisResult records through composition. Each AnalysisResult contains a set of Issue objects, and each Issue is supported by Evidence that cites a ReferenceDocument. Review stores the reviewer's outcome and owns the Comment and IssueMark records, so the original analysis is never changed. Decision depends on AuthorityRule and ValidationRule, which ensures that authority and structure are checked through explicit rules rather than by the language model. Enumerations such as DecisionStatus, IssueCategory, and ReviewOutcome define the allowed values used across the classes.
+
+#### D.2.3 Sequence Diagrams
+
+![Figure D.3: Sequence Diagram – Scenario 1: Analyze and Submit Draft](figures/final-d2-sequence-analyze-submit.svg)
+
+Figure D.3: Sequence Diagram – Scenario 1: Analyze and Submit Draft
+
+The sequence diagram shows how a Decision Author prepares and submits a draft. The author enters the draft text or uploads a document, and ITISAQ extracts the text and shows it for confirmation, or displays an error if extraction fails. When the author requests analysis, the system first checks that the text, issuing position, scope, and dates are provided, and asks the author to complete any missing fields before continuing. It then checks the template and the issuer's authority. If the authority check fails, an Authority Violation issue is recorded and the draft is not sent to the language model. Otherwise, the system retrieves relevant passages and the Local Language Model returns the issues, explanations, and uncertainty. The result is saved and shown to the author, who may revise the draft or submit it for review.
+
+![Figure D.4: Sequence Diagram – Scenario 2: Claim and Review a Submitted Decision](figures/final-d2-sequence-claim-review.svg)
+
+Figure D.4: Sequence Diagram – Scenario 2: Claim and Review a Submitted Decision
+
+The sequence diagram shows how an Administrative Reviewer handles a submitted decision. The reviewer opens the review queue, which lists the decisions pending review within the reviewer's scope, and claims one of them. If access is denied or the decision has already been claimed, the claim is rejected. Otherwise, the status is set to Under Review and the reviewer can see the draft, its analysis, the supporting evidence, and the author's notes. The reviewer may add comments or mark issues as incorrect or not applicable without changing the original result. The reviewer then approves, rejects, or returns the decision, and a justification is required for rejection or return. The system saves the review, updates the status, notifies the author, and records the action in the audit log.
+
+#### D.2.4 ER Diagram
+
+![Figure D.5: Entity–Relationship Diagram](figures/final-d2-erd.svg)
+
+Figure D.5: Entity–Relationship Diagram
+
+The ERD of ITISAQ shows the main data entities required to support draft preparation, analysis, and administrative review. USER stores each account, including the user's position, and is linked to ROLE through USER_ROLE, which resolves the many-to-many relationship between users and roles. DECISION stores each draft and its details and has a one-to-one relationship with UPLOADED_FILE and one-to-many relationships with ANALYSIS_RESULT and REVIEW. Each ANALYSIS_RESULT contains many ISSUE records, and each ISSUE is supported by EVIDENCE that refers to a REFERENCE_DOCUMENT. REVIEW stores the reviewer's outcome and contains COMMENT and ISSUE_MARK records, keeping reviewer feedback separate from the original analysis. NOTIFICATION and AUDIT_LOG record messages to users and important system actions to support accountability and traceability.
+
+#### D.2.5 Data Flow Diagram (DFD)
+
+![Figure D.6: Data Flow Diagram – Level 0 (Context Diagram)](figures/final-d2-dfd-level-0.svg)
+
+Figure D.6: Data Flow Diagram – Level 0 (Context Diagram)
+
+The Level 0 Data Flow Diagram, or context diagram, shows ITISAQ as a single process and the data it exchanges with its three external entities. The Decision Author sends drafts and submissions and receives analysis results, saved drafts, and status updates. The Administrative Reviewer receives submitted decisions with their analysis and sends back review decisions and comments. The Configuration Administrator provides users, reference documents, and rules and receives confirmation that the settings were saved.
+
+![Figure D.7: Data Flow Diagram – Level 1](figures/final-d2-dfd-level-1.svg)
+
+Figure D.7: Data Flow Diagram – Level 1
+
+The Level 1 Data Flow Diagram breaks ITISAQ into four main processes and four data stores. Manage Drafts (1.0) receives drafts from the author, stores them in D1 Decisions, and passes the draft to Analyze Draft (2.0). The analysis process reads documents and rules from D4, saves its output in D2 Analysis Results, and returns the results to the author. Review Decision (3.0) reads submitted decisions and their analysis, exchanges data with the reviewer, saves reviews in D3, and updates the decision status in D1 so the author can see the outcome. Manage Settings (4.0) allows the administrator to maintain the users, documents, and rules stored in D4.
+
+#### D.2.6 Flow Charts
+
+![Figure D.8: Flow Chart 1 – Draft Analysis Algorithm](figures/final-d2-flowchart-draft-analysis.svg)
+
+Figure D.8: Flow Chart 1 – Draft Analysis Algorithm
+
+The flowchart shows the steps ITISAQ follows when analyzing a draft. The issuing position is filled in from the author's account by default and can be changed. If the text, issuing position, scope, or dates are missing, the author is asked to complete them before the analysis continues. The draft is then checked against the template, and any violations are recorded as issues. Next, the issuer's authority and scope are checked against the authority rules. If the issuer is not authorized, an Authority Violation issue is recorded and the language model is skipped. Otherwise, relevant passages are retrieved and analyzed by the local language model. If the evidence is not enough to reach a conclusion, the result is marked inconclusive with a reason. Finally, the result is saved and the summary is shown to the author.
+
+![Figure D.9: Flow Chart 2 – Submission and Review Process](figures/final-d2-flowchart-submission-review.svg)
+
+Figure D.9: Flow Chart 2 – Submission and Review Process
+
+The flowchart shows the business process from submission to the final review decision. After the author submits an analyzed draft, the system attaches the latest analysis, sets the status to Pending Review, locks the draft, and notifies the reviewers. A reviewer then claims the decision if it is still available and reviews the draft, its analysis, and its evidence. The reviewer either approves the decision or rejects or returns it, and a justification must be provided for rejection or return. The system then updates the status, notifies the author, and records the action in the audit log. If the draft was returned for revision, the author revises it, analyzes it again, and resubmits it.

@@ -1,0 +1,390 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1450" viewBox="0 0 2100 1450" font-family="Segoe UI, Liberation Sans, Arial, sans-serif">
+<rect width="2100" height="1450" fill="#ffffff"/>
+<polyline points="1200.0,103.0 1330.0,103.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1760.0,103.0 1630.0,103.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="900.0,148.0 770.0,148.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="990.0,60.0 990.0,28.0 190.0,28.0 190.0,60.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1010.0,256.0 1010.0,356.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1120.0,256.0 1120.0,306.0 1480.0,306.0 1480.0,356.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="940.0,356.0 940.0,324.0 680.0,324.0 680.0,236.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="900.0,426.0 770.0,426.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1200.0,426.0 1330.0,426.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1630.0,426.0 1760.0,426.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1050.0,632.0 1050.0,732.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1140.0,732.0 1140.0,682.0 1390.0,682.0 1390.0,552.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1520.0,552.0 1520.0,732.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1200.0,800.0 1265.0,800.0 1265.0,1018.0 1330.0,1018.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1480.0,968.0 1480.0,868.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1630.0,1046.0 1910.0,1046.0 1910.0,512.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1480.0,1124.0 1480.0,1224.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<polyline points="1200.0,1292.0 1330.0,1292.0" fill="none" stroke="#4a5468" stroke-width="1.6"/>
+<rect x="40" y="60" width="300" height="136" fill="#ffffff" stroke="#c9933c" stroke-width="1.4"/>
+<rect x="40" y="60" width="300" height="30" fill="#fbe6c4" stroke="#c9933c" stroke-width="1.4"/>
+<text x="190.0" y="80" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6b4a14">AUDIT_LOG</text>
+<line x1="96" y1="90" x2="96" y2="196" stroke="#c9933c" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="48" y="107" font-size="10.5" font-weight="700" fill="#6b4a14">PK</text>
+<text x="104" y="107" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">log_id</text>
+<text x="332" y="107" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="48" y="127" font-size="10.5" font-weight="700" fill="#6b4a14">FK</text>
+<text x="104" y="127" font-size="11.5" font-weight="700" fill="#1f2a44">user_id</text>
+<text x="332" y="127" text-anchor="end" font-size="11" fill="#5a6478">INT NULL</text>
+<text x="48" y="147" font-size="10.5" font-weight="700" fill="#6b4a14"></text>
+<text x="104" y="147" font-size="11.5" fill="#1f2a44">action_type</text>
+<text x="332" y="147" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(50)</text>
+<text x="48" y="167" font-size="10.5" font-weight="700" fill="#6b4a14"></text>
+<text x="104" y="167" font-size="11.5" fill="#1f2a44">timestamp</text>
+<text x="332" y="167" text-anchor="end" font-size="11" fill="#5a6478">DATETIME</text>
+<text x="48" y="187" font-size="10.5" font-weight="700" fill="#6b4a14"></text>
+<text x="104" y="187" font-size="11.5" fill="#1f2a44">details</text>
+<text x="332" y="187" text-anchor="end" font-size="11" fill="#5a6478">TEXT</text>
+<rect x="470" y="60" width="300" height="176" fill="#ffffff" stroke="#6d8fc9" stroke-width="1.4"/>
+<rect x="470" y="60" width="300" height="30" fill="#e3ecfa" stroke="#6d8fc9" stroke-width="1.4"/>
+<text x="620.0" y="80" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a3a5e">NOTIFICATION</text>
+<line x1="526" y1="90" x2="526" y2="236" stroke="#6d8fc9" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="478" y="107" font-size="10.5" font-weight="700" fill="#2a3a5e">PK</text>
+<text x="534" y="107" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">notification_id</text>
+<text x="762" y="107" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="478" y="127" font-size="10.5" font-weight="700" fill="#2a3a5e">FK</text>
+<text x="534" y="127" font-size="11.5" font-weight="700" fill="#1f2a44">user_id</text>
+<text x="762" y="127" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="478" y="147" font-size="10.5" font-weight="700" fill="#2a3a5e">FK</text>
+<text x="534" y="147" font-size="11.5" font-weight="700" fill="#1f2a44">decision_id</text>
+<text x="762" y="147" text-anchor="end" font-size="11" fill="#5a6478">INT NULL</text>
+<text x="478" y="167" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="534" y="167" font-size="11.5" fill="#1f2a44">channel</text>
+<text x="762" y="167" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(10)</text>
+<text x="478" y="187" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="534" y="187" font-size="11.5" fill="#1f2a44">message</text>
+<text x="762" y="187" text-anchor="end" font-size="11" fill="#5a6478">TEXT</text>
+<text x="478" y="207" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="534" y="207" font-size="11.5" fill="#1f2a44">is_read</text>
+<text x="762" y="207" text-anchor="end" font-size="11" fill="#5a6478">BOOLEAN</text>
+<text x="478" y="227" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="534" y="227" font-size="11.5" fill="#1f2a44">sent_at</text>
+<text x="762" y="227" text-anchor="end" font-size="11" fill="#5a6478">DATETIME</text>
+<rect x="900" y="60" width="300" height="196" fill="#ffffff" stroke="#6d8fc9" stroke-width="1.4"/>
+<rect x="900" y="60" width="300" height="30" fill="#e3ecfa" stroke="#6d8fc9" stroke-width="1.4"/>
+<text x="1050.0" y="80" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a3a5e">USER</text>
+<line x1="956" y1="90" x2="956" y2="256" stroke="#6d8fc9" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="908" y="107" font-size="10.5" font-weight="700" fill="#2a3a5e">PK</text>
+<text x="964" y="107" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">user_id</text>
+<text x="1192" y="107" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="908" y="127" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="964" y="127" font-size="11.5" fill="#1f2a44">full_name</text>
+<text x="1192" y="127" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(100)</text>
+<text x="908" y="147" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="964" y="147" font-size="11.5" fill="#1f2a44">email</text>
+<text x="1192" y="147" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(100) UNIQUE</text>
+<text x="908" y="167" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="964" y="167" font-size="11.5" fill="#1f2a44">username</text>
+<text x="1192" y="167" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(50) UNIQUE</text>
+<text x="908" y="187" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="964" y="187" font-size="11.5" fill="#1f2a44">password_hash</text>
+<text x="1192" y="187" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(255)</text>
+<text x="908" y="207" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="964" y="207" font-size="11.5" fill="#1f2a44">position</text>
+<text x="1192" y="207" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(100)</text>
+<text x="908" y="227" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="964" y="227" font-size="11.5" fill="#1f2a44">is_active</text>
+<text x="1192" y="227" text-anchor="end" font-size="11" fill="#5a6478">BOOLEAN</text>
+<text x="908" y="247" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="964" y="247" font-size="11.5" fill="#1f2a44">created_at</text>
+<text x="1192" y="247" text-anchor="end" font-size="11" fill="#5a6478">DATETIME</text>
+<rect x="1330" y="60" width="300" height="96" fill="#ffffff" stroke="#6d8fc9" stroke-width="1.4"/>
+<rect x="1330" y="60" width="300" height="30" fill="#e3ecfa" stroke="#6d8fc9" stroke-width="1.4"/>
+<text x="1480.0" y="80" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a3a5e">USER_ROLE</text>
+<line x1="1386" y1="90" x2="1386" y2="156" stroke="#6d8fc9" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="1338" y="107" font-size="10.5" font-weight="700" fill="#2a3a5e">PK, FK</text>
+<text x="1394" y="107" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">user_id</text>
+<text x="1622" y="107" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="127" font-size="10.5" font-weight="700" fill="#2a3a5e">PK, FK</text>
+<text x="1394" y="127" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">role_id</text>
+<text x="1622" y="127" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="147" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="1394" y="147" font-size="11.5" fill="#1f2a44">assigned_at</text>
+<text x="1622" y="147" text-anchor="end" font-size="11" fill="#5a6478">DATETIME</text>
+<rect x="1760" y="60" width="300" height="96" fill="#ffffff" stroke="#6d8fc9" stroke-width="1.4"/>
+<rect x="1760" y="60" width="300" height="30" fill="#e3ecfa" stroke="#6d8fc9" stroke-width="1.4"/>
+<text x="1910.0" y="80" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a3a5e">ROLE</text>
+<line x1="1816" y1="90" x2="1816" y2="156" stroke="#6d8fc9" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="1768" y="107" font-size="10.5" font-weight="700" fill="#2a3a5e">PK</text>
+<text x="1824" y="107" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">role_id</text>
+<text x="2052" y="107" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1768" y="127" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="1824" y="127" font-size="11.5" fill="#1f2a44">name</text>
+<text x="2052" y="127" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(50) UNIQUE</text>
+<text x="1768" y="147" font-size="10.5" font-weight="700" fill="#2a3a5e"></text>
+<text x="1824" y="147" font-size="11.5" fill="#1f2a44">permissions</text>
+<text x="2052" y="147" text-anchor="end" font-size="11" fill="#5a6478">TEXT</text>
+<rect x="470" y="356" width="300" height="156" fill="#ffffff" stroke="#5aa877" stroke-width="1.4"/>
+<rect x="470" y="356" width="300" height="30" fill="#d7efe0" stroke="#5aa877" stroke-width="1.4"/>
+<text x="620.0" y="376" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5a3d">UPLOADED_FILE</text>
+<line x1="526" y1="386" x2="526" y2="512" stroke="#5aa877" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="478" y="403" font-size="10.5" font-weight="700" fill="#2d5a3d">PK</text>
+<text x="534" y="403" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">file_id</text>
+<text x="762" y="403" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="478" y="423" font-size="10.5" font-weight="700" fill="#2d5a3d">FK</text>
+<text x="534" y="423" font-size="11.5" font-weight="700" fill="#1f2a44">decision_id</text>
+<text x="762" y="423" text-anchor="end" font-size="11" fill="#5a6478">INT UNIQUE</text>
+<text x="478" y="443" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="534" y="443" font-size="11.5" fill="#1f2a44">file_name</text>
+<text x="762" y="443" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(255)</text>
+<text x="478" y="463" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="534" y="463" font-size="11.5" fill="#1f2a44">format</text>
+<text x="762" y="463" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(10)</text>
+<text x="478" y="483" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="534" y="483" font-size="11.5" fill="#1f2a44">size_kb</text>
+<text x="762" y="483" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="478" y="503" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="534" y="503" font-size="11.5" fill="#1f2a44">extracted_text</text>
+<text x="762" y="503" text-anchor="end" font-size="11" fill="#5a6478">TEXT</text>
+<rect x="900" y="356" width="300" height="276" fill="#ffffff" stroke="#5aa877" stroke-width="1.4"/>
+<rect x="900" y="356" width="300" height="30" fill="#d7efe0" stroke="#5aa877" stroke-width="1.4"/>
+<text x="1050.0" y="376" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5a3d">DECISION</text>
+<line x1="956" y1="386" x2="956" y2="632" stroke="#5aa877" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="908" y="403" font-size="10.5" font-weight="700" fill="#2d5a3d">PK</text>
+<text x="964" y="403" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">decision_id</text>
+<text x="1192" y="403" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="908" y="423" font-size="10.5" font-weight="700" fill="#2d5a3d">FK</text>
+<text x="964" y="423" font-size="11.5" font-weight="700" fill="#1f2a44">author_id</text>
+<text x="1192" y="423" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="908" y="443" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="443" font-size="11.5" fill="#1f2a44">text</text>
+<text x="1192" y="443" text-anchor="end" font-size="11" fill="#5a6478">TEXT</text>
+<text x="908" y="463" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="463" font-size="11.5" fill="#1f2a44">issuing_position</text>
+<text x="1192" y="463" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(100)</text>
+<text x="908" y="483" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="483" font-size="11.5" fill="#1f2a44">scope</text>
+<text x="1192" y="483" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(255)</text>
+<text x="908" y="503" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="503" font-size="11.5" fill="#1f2a44">effective_start</text>
+<text x="1192" y="503" text-anchor="end" font-size="11" fill="#5a6478">DATE</text>
+<text x="908" y="523" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="523" font-size="11.5" fill="#1f2a44">effective_end</text>
+<text x="1192" y="523" text-anchor="end" font-size="11" fill="#5a6478">DATE NULL</text>
+<text x="908" y="543" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="543" font-size="11.5" fill="#1f2a44">template_name</text>
+<text x="1192" y="543" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(100)</text>
+<text x="908" y="563" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="563" font-size="11.5" fill="#1f2a44">status</text>
+<text x="1192" y="563" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(20)</text>
+<text x="908" y="583" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="583" font-size="11.5" fill="#1f2a44">submission_notes</text>
+<text x="1192" y="583" text-anchor="end" font-size="11" fill="#5a6478">TEXT NULL</text>
+<text x="908" y="603" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="603" font-size="11.5" fill="#1f2a44">created_at</text>
+<text x="1192" y="603" text-anchor="end" font-size="11" fill="#5a6478">DATETIME</text>
+<text x="908" y="623" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="623" font-size="11.5" fill="#1f2a44">updated_at</text>
+<text x="1192" y="623" text-anchor="end" font-size="11" fill="#5a6478">DATETIME</text>
+<rect x="1330" y="356" width="300" height="196" fill="#ffffff" stroke="#8a73bf" stroke-width="1.4"/>
+<rect x="1330" y="356" width="300" height="30" fill="#e4dcf3" stroke="#8a73bf" stroke-width="1.4"/>
+<text x="1480.0" y="376" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4b3a7a">REVIEW</text>
+<line x1="1386" y1="386" x2="1386" y2="552" stroke="#8a73bf" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="1338" y="403" font-size="10.5" font-weight="700" fill="#4b3a7a">PK</text>
+<text x="1394" y="403" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">review_id</text>
+<text x="1622" y="403" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="423" font-size="10.5" font-weight="700" fill="#4b3a7a">FK</text>
+<text x="1394" y="423" font-size="11.5" font-weight="700" fill="#1f2a44">decision_id</text>
+<text x="1622" y="423" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="443" font-size="10.5" font-weight="700" fill="#4b3a7a">FK</text>
+<text x="1394" y="443" font-size="11.5" font-weight="700" fill="#1f2a44">reviewer_id</text>
+<text x="1622" y="443" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="463" font-size="10.5" font-weight="700" fill="#4b3a7a">FK</text>
+<text x="1394" y="463" font-size="11.5" font-weight="700" fill="#1f2a44">analysis_id</text>
+<text x="1622" y="463" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="483" font-size="10.5" font-weight="700" fill="#4b3a7a"></text>
+<text x="1394" y="483" font-size="11.5" fill="#1f2a44">claimed_at</text>
+<text x="1622" y="483" text-anchor="end" font-size="11" fill="#5a6478">DATETIME</text>
+<text x="1338" y="503" font-size="10.5" font-weight="700" fill="#4b3a7a"></text>
+<text x="1394" y="503" font-size="11.5" fill="#1f2a44">completed_at</text>
+<text x="1622" y="503" text-anchor="end" font-size="11" fill="#5a6478">DATETIME NULL</text>
+<text x="1338" y="523" font-size="10.5" font-weight="700" fill="#4b3a7a"></text>
+<text x="1394" y="523" font-size="11.5" fill="#1f2a44">outcome</text>
+<text x="1622" y="523" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(20) NULL</text>
+<text x="1338" y="543" font-size="10.5" font-weight="700" fill="#4b3a7a"></text>
+<text x="1394" y="543" font-size="11.5" fill="#1f2a44">justification</text>
+<text x="1622" y="543" text-anchor="end" font-size="11" fill="#5a6478">TEXT NULL</text>
+<rect x="1760" y="356" width="300" height="156" fill="#ffffff" stroke="#8a73bf" stroke-width="1.4"/>
+<rect x="1760" y="356" width="300" height="30" fill="#e4dcf3" stroke="#8a73bf" stroke-width="1.4"/>
+<text x="1910.0" y="376" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4b3a7a">COMMENT</text>
+<line x1="1816" y1="386" x2="1816" y2="512" stroke="#8a73bf" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="1768" y="403" font-size="10.5" font-weight="700" fill="#4b3a7a">PK</text>
+<text x="1824" y="403" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">comment_id</text>
+<text x="2052" y="403" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1768" y="423" font-size="10.5" font-weight="700" fill="#4b3a7a">FK</text>
+<text x="1824" y="423" font-size="11.5" font-weight="700" fill="#1f2a44">review_id</text>
+<text x="2052" y="423" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1768" y="443" font-size="10.5" font-weight="700" fill="#4b3a7a">FK</text>
+<text x="1824" y="443" font-size="11.5" font-weight="700" fill="#1f2a44">issue_id</text>
+<text x="2052" y="443" text-anchor="end" font-size="11" fill="#5a6478">INT NULL</text>
+<text x="1768" y="463" font-size="10.5" font-weight="700" fill="#4b3a7a"></text>
+<text x="1824" y="463" font-size="11.5" fill="#1f2a44">text</text>
+<text x="2052" y="463" text-anchor="end" font-size="11" fill="#5a6478">TEXT</text>
+<text x="1768" y="483" font-size="10.5" font-weight="700" fill="#4b3a7a"></text>
+<text x="1824" y="483" font-size="11.5" fill="#1f2a44">section</text>
+<text x="2052" y="483" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(100) NULL</text>
+<text x="1768" y="503" font-size="10.5" font-weight="700" fill="#4b3a7a"></text>
+<text x="1824" y="503" font-size="11.5" fill="#1f2a44">created_at</text>
+<text x="2052" y="503" text-anchor="end" font-size="11" fill="#5a6478">DATETIME</text>
+<rect x="900" y="732" width="300" height="136" fill="#ffffff" stroke="#5aa877" stroke-width="1.4"/>
+<rect x="900" y="732" width="300" height="30" fill="#d7efe0" stroke="#5aa877" stroke-width="1.4"/>
+<text x="1050.0" y="752" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5a3d">ANALYSIS_RESULT</text>
+<line x1="956" y1="762" x2="956" y2="868" stroke="#5aa877" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="908" y="779" font-size="10.5" font-weight="700" fill="#2d5a3d">PK</text>
+<text x="964" y="779" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">analysis_id</text>
+<text x="1192" y="779" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="908" y="799" font-size="10.5" font-weight="700" fill="#2d5a3d">FK</text>
+<text x="964" y="799" font-size="11.5" font-weight="700" fill="#1f2a44">decision_id</text>
+<text x="1192" y="799" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="908" y="819" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="819" font-size="11.5" fill="#1f2a44">run_at</text>
+<text x="1192" y="819" text-anchor="end" font-size="11" fill="#5a6478">DATETIME</text>
+<text x="908" y="839" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="839" font-size="11.5" fill="#1f2a44">summary</text>
+<text x="1192" y="839" text-anchor="end" font-size="11" fill="#5a6478">TEXT</text>
+<text x="908" y="859" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="964" y="859" font-size="11.5" fill="#1f2a44">total_issues</text>
+<text x="1192" y="859" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<rect x="1330" y="732" width="300" height="136" fill="#ffffff" stroke="#8a73bf" stroke-width="1.4"/>
+<rect x="1330" y="732" width="300" height="30" fill="#e4dcf3" stroke="#8a73bf" stroke-width="1.4"/>
+<text x="1480.0" y="752" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4b3a7a">ISSUE_MARK</text>
+<line x1="1386" y1="762" x2="1386" y2="868" stroke="#8a73bf" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="1338" y="779" font-size="10.5" font-weight="700" fill="#4b3a7a">PK</text>
+<text x="1394" y="779" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">mark_id</text>
+<text x="1622" y="779" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="799" font-size="10.5" font-weight="700" fill="#4b3a7a">FK</text>
+<text x="1394" y="799" font-size="11.5" font-weight="700" fill="#1f2a44">review_id</text>
+<text x="1622" y="799" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="819" font-size="10.5" font-weight="700" fill="#4b3a7a">FK</text>
+<text x="1394" y="819" font-size="11.5" font-weight="700" fill="#1f2a44">issue_id</text>
+<text x="1622" y="819" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="839" font-size="10.5" font-weight="700" fill="#4b3a7a"></text>
+<text x="1394" y="839" font-size="11.5" fill="#1f2a44">mark</text>
+<text x="1622" y="839" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(20)</text>
+<text x="1338" y="859" font-size="10.5" font-weight="700" fill="#4b3a7a"></text>
+<text x="1394" y="859" font-size="11.5" fill="#1f2a44">reason</text>
+<text x="1622" y="859" text-anchor="end" font-size="11" fill="#5a6478">TEXT</text>
+<rect x="1330" y="968" width="300" height="156" fill="#ffffff" stroke="#5aa877" stroke-width="1.4"/>
+<rect x="1330" y="968" width="300" height="30" fill="#d7efe0" stroke="#5aa877" stroke-width="1.4"/>
+<text x="1480.0" y="988" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5a3d">ISSUE</text>
+<line x1="1386" y1="998" x2="1386" y2="1124" stroke="#5aa877" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="1338" y="1015" font-size="10.5" font-weight="700" fill="#2d5a3d">PK</text>
+<text x="1394" y="1015" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">issue_id</text>
+<text x="1622" y="1015" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="1035" font-size="10.5" font-weight="700" fill="#2d5a3d">FK</text>
+<text x="1394" y="1035" font-size="11.5" font-weight="700" fill="#1f2a44">analysis_id</text>
+<text x="1622" y="1035" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="1055" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="1394" y="1055" font-size="11.5" fill="#1f2a44">category</text>
+<text x="1622" y="1055" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(30)</text>
+<text x="1338" y="1075" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="1394" y="1075" font-size="11.5" fill="#1f2a44">explanation</text>
+<text x="1622" y="1075" text-anchor="end" font-size="11" fill="#5a6478">TEXT</text>
+<text x="1338" y="1095" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="1394" y="1095" font-size="11.5" fill="#1f2a44">highlighted_text</text>
+<text x="1622" y="1095" text-anchor="end" font-size="11" fill="#5a6478">TEXT NULL</text>
+<text x="1338" y="1115" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="1394" y="1115" font-size="11.5" fill="#1f2a44">uncertainty</text>
+<text x="1622" y="1115" text-anchor="end" font-size="11" fill="#5a6478">TEXT NULL</text>
+<rect x="900" y="1224" width="300" height="176" fill="#ffffff" stroke="#c9933c" stroke-width="1.4"/>
+<rect x="900" y="1224" width="300" height="30" fill="#fbe6c4" stroke="#c9933c" stroke-width="1.4"/>
+<text x="1050.0" y="1244" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6b4a14">REFERENCE_DOCUMENT</text>
+<line x1="956" y1="1254" x2="956" y2="1400" stroke="#c9933c" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="908" y="1271" font-size="10.5" font-weight="700" fill="#6b4a14">PK</text>
+<text x="964" y="1271" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">document_id</text>
+<text x="1192" y="1271" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="908" y="1291" font-size="10.5" font-weight="700" fill="#6b4a14"></text>
+<text x="964" y="1291" font-size="11.5" fill="#1f2a44">title</text>
+<text x="1192" y="1291" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(255)</text>
+<text x="908" y="1311" font-size="10.5" font-weight="700" fill="#6b4a14"></text>
+<text x="964" y="1311" font-size="11.5" fill="#1f2a44">type</text>
+<text x="1192" y="1311" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(20)</text>
+<text x="908" y="1331" font-size="10.5" font-weight="700" fill="#6b4a14"></text>
+<text x="964" y="1331" font-size="11.5" fill="#1f2a44">category</text>
+<text x="1192" y="1331" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(100)</text>
+<text x="908" y="1351" font-size="10.5" font-weight="700" fill="#6b4a14"></text>
+<text x="964" y="1351" font-size="11.5" fill="#1f2a44">language</text>
+<text x="1192" y="1351" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(5)</text>
+<text x="908" y="1371" font-size="10.5" font-weight="700" fill="#6b4a14"></text>
+<text x="964" y="1371" font-size="11.5" fill="#1f2a44">file_path</text>
+<text x="1192" y="1371" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(255)</text>
+<text x="908" y="1391" font-size="10.5" font-weight="700" fill="#6b4a14"></text>
+<text x="964" y="1391" font-size="11.5" fill="#1f2a44">is_active</text>
+<text x="1192" y="1391" text-anchor="end" font-size="11" fill="#5a6478">BOOLEAN</text>
+<rect x="1330" y="1224" width="300" height="136" fill="#ffffff" stroke="#5aa877" stroke-width="1.4"/>
+<rect x="1330" y="1224" width="300" height="30" fill="#d7efe0" stroke="#5aa877" stroke-width="1.4"/>
+<text x="1480.0" y="1244" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5a3d">EVIDENCE</text>
+<line x1="1386" y1="1254" x2="1386" y2="1360" stroke="#5aa877" stroke-width="0.8" stroke-opacity="0.6"/>
+<text x="1338" y="1271" font-size="10.5" font-weight="700" fill="#2d5a3d">PK</text>
+<text x="1394" y="1271" font-size="11.5" font-weight="700" text-decoration="underline" fill="#1f2a44">evidence_id</text>
+<text x="1622" y="1271" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="1291" font-size="10.5" font-weight="700" fill="#2d5a3d">FK</text>
+<text x="1394" y="1291" font-size="11.5" font-weight="700" fill="#1f2a44">issue_id</text>
+<text x="1622" y="1291" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="1311" font-size="10.5" font-weight="700" fill="#2d5a3d">FK</text>
+<text x="1394" y="1311" font-size="11.5" font-weight="700" fill="#1f2a44">document_id</text>
+<text x="1622" y="1311" text-anchor="end" font-size="11" fill="#5a6478">INT</text>
+<text x="1338" y="1331" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="1394" y="1331" font-size="11.5" fill="#1f2a44">passage_text</text>
+<text x="1622" y="1331" text-anchor="end" font-size="11" fill="#5a6478">TEXT</text>
+<text x="1338" y="1351" font-size="10.5" font-weight="700" fill="#2d5a3d"></text>
+<text x="1394" y="1351" font-size="11.5" fill="#1f2a44">location</text>
+<text x="1622" y="1351" text-anchor="end" font-size="11" fill="#5a6478">VARCHAR(100)</text>
+<text x="1216.0" y="124.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1314.0" y="124.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1744.0" y="124.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1646.0" y="124.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="884.0" y="169.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="786.0" y="169.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1004.0" y="44.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="204.0" y="44.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1024.0" y="284.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1024.0" y="340.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1134.0" y="284.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1494.0" y="340.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="954.0" y="340.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="694.0" y="264.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="884.0" y="447.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="786.0" y="447.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1216.0" y="447.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1314.0" y="447.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1646.0" y="447.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1744.0" y="447.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1064.0" y="660.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1064.0" y="716.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1154.0" y="716.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1404.0" y="580.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1534.0" y="580.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1534.0" y="716.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1216.0" y="821.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1314.0" y="1039.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1494.0" y="952.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1494.0" y="896.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1646.0" y="1067.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1924.0" y="540.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1494.0" y="1152.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1494.0" y="1208.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1216.0" y="1313.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">1</text>
+<text x="1314.0" y="1313.0" text-anchor="middle" font-size="16" font-weight="700" fill="#b03a2e">M</text>
+<text x="1265.0" y="96.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">has (1:M)</text>
+<text x="1695.0" y="96.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">assigned in (1:M)</text>
+<text x="835.0" y="141.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">receives (1:M)</text>
+<text x="590.0" y="21.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">performs (1:M)</text>
+<text x="1018.0" y="310.0" text-anchor="start" font-size="11" font-style="italic" fill="#555">authors (1:M)</text>
+<text x="1300.0" y="299.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">reviews (1:M)</text>
+<text x="810.0" y="317.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">about (1:M)</text>
+<text x="835.0" y="419.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">has (1:1)</text>
+<text x="1265.0" y="419.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">reviewed in (1:M)</text>
+<text x="1695.0" y="419.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">contains (1:M)</text>
+<text x="1058.0" y="686.0" text-anchor="start" font-size="11" font-style="italic" fill="#555">produces (1:M)</text>
+<text x="1265.0" y="675.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">examined in (1:M)</text>
+<text x="1528.0" y="646.0" text-anchor="start" font-size="11" font-style="italic" fill="#555">contains (1:M)</text>
+<text x="1273.0" y="913.0" text-anchor="start" font-size="11" font-style="italic" fill="#555">contains (1:M)</text>
+<text x="1488.0" y="922.0" text-anchor="start" font-size="11" font-style="italic" fill="#555">marked by (1:M)</text>
+<text x="1918.0" y="783.0" text-anchor="start" font-size="11" font-style="italic" fill="#555">discussed in (1:M)</text>
+<text x="1488.0" y="1178.0" text-anchor="start" font-size="11" font-style="italic" fill="#555">supported by (1:M)</text>
+<text x="1265.0" y="1285.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">cited in (1:M)</text>
+<text x="1480.0" y="50" text-anchor="middle" font-size="12" font-weight="700" fill="#b03a2e">USER M:N ROLE (through USER_ROLE)</text>
+</svg>

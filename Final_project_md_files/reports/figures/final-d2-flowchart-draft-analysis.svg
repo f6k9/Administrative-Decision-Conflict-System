@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="1500" viewBox="0 0 1260 1500" font-family="Segoe UI, Liberation Sans, Arial, sans-serif">
+<defs><marker id="a" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#3f4a5c"/></marker></defs>
+<rect width="1260" height="1500" fill="#ffffff"/>
+<text x="24" y="38" font-size="22" font-weight="700" fill="#111827">Flowchart 1: Draft Analysis Algorithm</text>
+<polyline points="420,115.0 420,150.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,220.0 420,255.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="550.0,320 685.0,320" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="820,289.0 820,185 546.0,185" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,385.0 420,425.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,495.0 420,529.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,591.0 420,620.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="550.0,680 965.0,680" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,740.0 420,769.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,831.0 420,864.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,926.0 420,959.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,1021.0 420,1045.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="550.0,1105 685.0,1105" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,1165.0 420,1189.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,1251.0 420,1289.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="820,1136.0 820,1305 555.0,1305" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="1100,722.0 1100,1335 555.0,1335" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,1351.0 420,1382.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="420,1438.0 420,1455.0" fill="none" stroke="#3f4a5c" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="330.0" y="65.0" width="180" height="50" rx="25.0" fill="#d7efe0" stroke="#5aa877" stroke-width="1.7"/>
+<text x="420" y="95.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">Start</text>
+<polygon points="296.0,150.0 560.0,150.0 544.0,220.0 280.0,220.0" fill="#f1e9f7" stroke="#9b7fb8" stroke-width="1.7"/>
+<text x="420" y="164.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Receive draft text, scope, and</text>
+<text x="420" y="181.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">dates; issuing position defaults</text>
+<text x="420" y="198.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">to the author&#x27;s position</text>
+<text x="420" y="215.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">(editable)</text>
+<polygon points="420,255.0 550.0,320 420,385.0 290.0,320" fill="#fdf0d2" stroke="#d39a3a" stroke-width="1.7"/>
+<text x="420" y="308.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Are the text, issuing</text>
+<text x="420" y="325.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">position, scope, and</text>
+<text x="420" y="342.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">dates all provided?</text>
+<rect x="685.0" y="289.0" width="270" height="62" rx="4" fill="#e8f0fb" stroke="#7f9ccc" stroke-width="1.7"/>
+<text x="820" y="316.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Ask the author to complete the</text>
+<text x="820" y="333.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">missing fields</text>
+<rect x="285.0" y="425.0" width="270" height="70" rx="4" fill="#e8f0fb" stroke="#7f9ccc" stroke-width="1.7"/>
+<text x="420" y="448.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Check the draft against the</text>
+<text x="420" y="465.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">template; record any template</text>
+<text x="420" y="482.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">violations as issues</text>
+<rect x="285.0" y="529.0" width="270" height="62" rx="4" fill="#e8f0fb" stroke="#7f9ccc" stroke-width="1.7"/>
+<text x="420" y="556.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Check issuer authority and scope</text>
+<text x="420" y="573.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">against authority rules</text>
+<polygon points="420,620.0 550.0,680 420,740.0 290.0,680" fill="#fdf0d2" stroke="#d39a3a" stroke-width="1.7"/>
+<text x="420" y="668.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Is the issuer</text>
+<text x="420" y="685.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">authorized for this</text>
+<text x="420" y="702.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">action and scope?</text>
+<rect x="965.0" y="638.0" width="270" height="84" rx="4" fill="#e8f0fb" stroke="#7f9ccc" stroke-width="1.7"/>
+<text x="1100" y="668.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Record Authority Violation issue</text>
+<text x="1100" y="685.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">(draft is not sent to the language</text>
+<text x="1100" y="702.0" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">model)</text>
+<rect x="285.0" y="769.0" width="270" height="62" rx="4" fill="#e8f0fb" stroke="#7f9ccc" stroke-width="1.7"/>
+<text x="420" y="796.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Retrieve relevant reference</text>
+<text x="420" y="813.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">passages</text>
+<rect x="285.0" y="864.0" width="270" height="62" rx="4" fill="#e8f0fb" stroke="#7f9ccc" stroke-width="1.7"/>
+<text x="420" y="891.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Send draft and passages to the</text>
+<text x="420" y="908.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">local language model</text>
+<rect x="285.0" y="959.0" width="270" height="62" rx="4" fill="#e8f0fb" stroke="#7f9ccc" stroke-width="1.7"/>
+<text x="420" y="986.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Receive issues, explanations, and</text>
+<text x="420" y="1003.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">uncertainty</text>
+<polygon points="420,1045.0 550.0,1105 420,1165.0 290.0,1105" fill="#fdf0d2" stroke="#d39a3a" stroke-width="1.7"/>
+<text x="420" y="1101.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Is the evidence enough</text>
+<text x="420" y="1118.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">to reach a conclusion?</text>
+<rect x="685.0" y="1074.0" width="270" height="62" rx="4" fill="#e8f0fb" stroke="#7f9ccc" stroke-width="1.7"/>
+<text x="820" y="1101.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Mark result inconclusive and state</text>
+<text x="820" y="1118.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">the reason</text>
+<rect x="285.0" y="1189.0" width="270" height="62" rx="4" fill="#e8f0fb" stroke="#7f9ccc" stroke-width="1.7"/>
+<text x="420" y="1216.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Link each issue to its supporting</text>
+<text x="420" y="1233.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">passages</text>
+<rect x="285.0" y="1289.0" width="270" height="62" rx="4" fill="#e8f0fb" stroke="#7f9ccc" stroke-width="1.7"/>
+<text x="420" y="1316.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Save analysis result and set</text>
+<text x="420" y="1333.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">status to Analyzed</text>
+<polygon points="296.0,1382.0 560.0,1382.0 544.0,1438.0 280.0,1438.0" fill="#f1e9f7" stroke="#9b7fb8" stroke-width="1.7"/>
+<text x="420" y="1406.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">Show summary and categorized</text>
+<text x="420" y="1423.5" text-anchor="middle" font-size="13.5" font-weight="500" fill="#111827">issues</text>
+<rect x="330.0" y="1455.0" width="180" height="40" rx="20.0" fill="#d7efe0" stroke="#5aa877" stroke-width="1.7"/>
+<text x="420" y="1480.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#111827">End</text>
+<rect x="588.0" y="299" width="24" height="19" fill="#ffffff"/>
+<text x="600" y="313" text-anchor="middle" font-size="13.5" font-weight="700" fill="#000000">No</text>
+<rect x="430.0" y="391" width="32" height="19" fill="#ffffff"/>
+<text x="446" y="405" text-anchor="middle" font-size="13.5" font-weight="700" fill="#000000">Yes</text>
+<rect x="588.0" y="659" width="24" height="19" fill="#ffffff"/>
+<text x="600" y="673" text-anchor="middle" font-size="13.5" font-weight="700" fill="#000000">No</text>
+<rect x="430.0" y="741" width="32" height="19" fill="#ffffff"/>
+<text x="446" y="755" text-anchor="middle" font-size="13.5" font-weight="700" fill="#000000">Yes</text>
+<rect x="588.0" y="1084" width="24" height="19" fill="#ffffff"/>
+<text x="600" y="1098" text-anchor="middle" font-size="13.5" font-weight="700" fill="#000000">No</text>
+<rect x="430.0" y="1168" width="32" height="19" fill="#ffffff"/>
+<text x="446" y="1182" text-anchor="middle" font-size="13.5" font-weight="700" fill="#000000">Yes</text>
+</svg>

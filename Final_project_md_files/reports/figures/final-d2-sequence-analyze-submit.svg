@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="1588" viewBox="0 0 1070 1588" font-family="Segoe UI, Liberation Sans, Arial, sans-serif">
+<defs><marker id="fill" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 Z" fill="#5b6b8c"/></marker><marker id="open" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#5b6b8c" stroke-width="1.2"/></marker></defs>
+<rect width="1070" height="1588" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="700" fill="#2b3245">Analyze and Submit Draft</text>
+<rect x="45" y="180" width="985" height="316" fill="#f4f7fc" fill-opacity="0.75" stroke="#b5c3dc" stroke-width="1.2"/>
+<rect x="45" y="180" width="40" height="20" fill="#dde6f4" stroke="#b5c3dc" stroke-width="1"/>
+<text x="65" y="194" text-anchor="middle" font-size="11" font-weight="700" fill="#2b3245">opt</text>
+<text x="95" y="195" font-size="11.5" font-weight="700" fill="#2b3245">[Document uploaded]</text>
+<rect x="45" y="644" width="985" height="124" fill="#f4f7fc" fill-opacity="0.75" stroke="#b5c3dc" stroke-width="1.2"/>
+<rect x="45" y="644" width="40" height="20" fill="#dde6f4" stroke="#b5c3dc" stroke-width="1"/>
+<text x="65" y="658" text-anchor="middle" font-size="11" font-weight="700" fill="#2b3245">opt</text>
+<text x="95" y="659" font-size="11.5" font-weight="700" fill="#2b3245">[Text, issuing position, scope, or dates missing]</text>
+<rect x="45" y="878" width="985" height="294" fill="#f4f7fc" fill-opacity="0.75" stroke="#b5c3dc" stroke-width="1.2"/>
+<rect x="45" y="878" width="40" height="20" fill="#dde6f4" stroke="#b5c3dc" stroke-width="1"/>
+<text x="65" y="892" text-anchor="middle" font-size="11" font-weight="700" fill="#2b3245">alt</text>
+<text x="95" y="893" font-size="11.5" font-weight="700" fill="#2b3245">[Authority check failed]</text>
+<line x1="45" y1="1002" x2="1030" y2="1002" stroke="#b5c3dc" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="95" y="1017" font-size="11.5" font-weight="700" fill="#2b3245">[Authority check passed]</text>
+<rect x="45" y="1320" width="985" height="214" fill="#f4f7fc" fill-opacity="0.75" stroke="#b5c3dc" stroke-width="1.2"/>
+<rect x="45" y="1320" width="40" height="20" fill="#dde6f4" stroke="#b5c3dc" stroke-width="1"/>
+<text x="65" y="1334" text-anchor="middle" font-size="11" font-weight="700" fill="#2b3245">opt</text>
+<text x="95" y="1335" font-size="11.5" font-weight="700" fill="#2b3245">[Author submits the analyzed draft]</text>
+<rect x="61" y="268" width="953" height="208" fill="#f4f7fc" fill-opacity="0.75" stroke="#b5c3dc" stroke-width="1.2"/>
+<rect x="61" y="268" width="40" height="20" fill="#dde6f4" stroke="#b5c3dc" stroke-width="1"/>
+<text x="81" y="282" text-anchor="middle" font-size="11" font-weight="700" fill="#2b3245">alt</text>
+<text x="111" y="283" font-size="11.5" font-weight="700" fill="#2b3245">[Extraction failed]</text>
+<line x1="61" y1="350" x2="1014" y2="350" stroke="#b5c3dc" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="111" y="365" font-size="11.5" font-weight="700" fill="#2b3245">[Text extracted]</text>
+<line x1="150" y1="90" x2="150" y2="1568" stroke="#9aa6bd" stroke-width="1.1" stroke-dasharray="4 4"/>
+<rect x="55" y="56" width="190" height="38" fill="#e6f3ea" stroke="#9cc7a8" stroke-width="1.3"/>
+<text x="150" y="80" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2b3245">Decision Author</text>
+<line x1="530" y1="90" x2="530" y2="1568" stroke="#9aa6bd" stroke-width="1.1" stroke-dasharray="4 4"/>
+<rect x="435" y="56" width="190" height="38" fill="#e8f0fb" stroke="#9db3dd" stroke-width="1.3"/>
+<text x="530" y="80" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2b3245">ITISAQ</text>
+<line x1="910" y1="90" x2="910" y2="1568" stroke="#9aa6bd" stroke-width="1.1" stroke-dasharray="4 4"/>
+<rect x="815" y="56" width="190" height="38" fill="#eef1f6" stroke="#a9b6cc" stroke-width="1.3"/>
+<text x="910" y="80" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2b3245">Local Language Model</text>
+<line x1="150" y1="154" x2="530" y2="154" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="340.0" y="147" text-anchor="middle" font-size="12" fill="#2b3245">Enter draft text or upload document</text>
+<polyline points="530,216 572,216 572,234 531,234" fill="none" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="582" y="229" font-size="12" fill="#2b3245">Validate file and extract text (OCR if scanned)</text>
+<line x1="530" y1="328" x2="150" y2="328" stroke="#5b6b8c" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="340.0" y="321" text-anchor="middle" font-size="12" fill="#2b3245">Show error message</text>
+<line x1="530" y1="410" x2="150" y2="410" stroke="#5b6b8c" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="340.0" y="403" text-anchor="middle" font-size="12" fill="#2b3245">Show extracted text for preview</text>
+<line x1="150" y1="452" x2="530" y2="452" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="340.0" y="445" text-anchor="middle" font-size="12" fill="#2b3245">Edit and confirm text</text>
+<rect x="137.11999999999998" y="510" width="405.76000000000005" height="22" fill="#fdf0d2" stroke="#e3b973" stroke-width="1.1"/>
+<text x="340.0" y="525" text-anchor="middle" font-size="11" fill="#2b3245">Issuing position defaults to the author&#x27;s position (editable)</text>
+<line x1="150" y1="574" x2="530" y2="574" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="340.0" y="567" text-anchor="middle" font-size="12" fill="#2b3245">Request analysis</text>
+<polyline points="530,592 572,592 572,610 531,610" fill="none" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="582" y="605" font-size="12" fill="#2b3245">Save draft and check required fields</text>
+<line x1="530" y1="704" x2="150" y2="704" stroke="#5b6b8c" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="340.0" y="697" text-anchor="middle" font-size="12" fill="#2b3245">Ask author to complete the missing fields</text>
+<rect x="152.51999999999998" y="722" width="374.96000000000004" height="22" fill="#fdf0d2" stroke="#e3b973" stroke-width="1.1"/>
+<text x="340.0" y="737" text-anchor="middle" font-size="11" fill="#2b3245">Analysis does not continue until the fields are complete</text>
+<polyline points="530,782 572,782 572,800 531,800" fill="none" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="582" y="795" font-size="12" fill="#2b3245">Check template and record any violations</text>
+<polyline points="530,826 572,826 572,844 531,844" fill="none" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="582" y="839" font-size="12" fill="#2b3245">Check issuer authority and scope</text>
+<polyline points="530,914 572,914 572,932 531,932" fill="none" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="582" y="927" font-size="12" fill="#2b3245">Record Authority Violation issue</text>
+<rect x="204.88" y="958" width="270.24" height="22" fill="#fdf0d2" stroke="#e3b973" stroke-width="1.1"/>
+<text x="340.0" y="973" text-anchor="middle" font-size="11" fill="#2b3245">Draft is not sent to the language model</text>
+<polyline points="530,1038 572,1038 572,1056 531,1056" fill="none" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="582" y="1051" font-size="12" fill="#2b3245">Retrieve relevant reference passages</text>
+<line x1="530" y1="1106" x2="910" y2="1106" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="720.0" y="1099" text-anchor="middle" font-size="12" fill="#2b3245">Analyze draft and retrieved passages</text>
+<line x1="910" y1="1148" x2="530" y2="1148" stroke="#5b6b8c" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="720.0" y="1141" text-anchor="middle" font-size="12" fill="#2b3245">Return issues, explanations, and uncertainty</text>
+<polyline points="530,1186 572,1186 572,1204 531,1204" fill="none" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="582" y="1199" font-size="12" fill="#2b3245">Save analysis result and set status to Analyzed</text>
+<line x1="530" y1="1254" x2="150" y2="1254" stroke="#5b6b8c" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="340.0" y="1247" text-anchor="middle" font-size="12" fill="#2b3245">Show summary and categorized issues with evidence</text>
+<rect x="164.83999999999997" y="1272" width="350.32000000000005" height="22" fill="#fdf0d2" stroke="#e3b973" stroke-width="1.1"/>
+<text x="340.0" y="1287" text-anchor="middle" font-size="11" fill="#2b3245">Author may edit the draft and request analysis again</text>
+<line x1="150" y1="1380" x2="530" y2="1380" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="340.0" y="1373" text-anchor="middle" font-size="12" fill="#2b3245">Submit draft with optional notes</text>
+<polyline points="530,1398 572,1398 572,1416 531,1416" fill="none" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="582" y="1411" font-size="12" fill="#2b3245">Attach latest analysis, set Pending Review, and lock draft</text>
+<polyline points="530,1442 572,1442 572,1460 531,1460" fill="none" stroke="#5b6b8c" stroke-width="1.3" marker-end="url(#fill)"/>
+<text x="582" y="1455" font-size="12" fill="#2b3245">Notify reviewers and record audit log</text>
+<line x1="530" y1="1510" x2="150" y2="1510" stroke="#5b6b8c" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="340.0" y="1503" text-anchor="middle" font-size="12" fill="#2b3245">Confirm submission</text>
+</svg>

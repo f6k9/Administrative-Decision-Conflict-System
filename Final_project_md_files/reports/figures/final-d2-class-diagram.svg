@@ -1,0 +1,308 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1822" height="1752" viewBox="0 0 1822 1752" font-family="Segoe UI, Liberation Sans, Arial, sans-serif">
+<defs><marker id="open" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#555" stroke-width="1.3"/></marker><marker id="diamond" markerWidth="18" markerHeight="12" refX="1" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1,6 L8,1 L16,6 L8,11 Z" fill="#4a5468" stroke="#4a5468"/></marker></defs>
+<rect width="1822" height="1752" fill="#ffffff"/>
+<polyline points="760.0,164.0 690.0,164.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<polyline points="1050.0,164.0 1120.0,164.0" fill="none" stroke="#4a5468" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="855.0,50.0 855.0,22.0 185.0,22.0 185.0,50.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<polyline points="1625.0,50.0 1625.0,22.0 955.0,22.0 955.0,50.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<polyline points="865.0,278.0 865.0,368.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<polyline points="975.0,278.0 975.0,323.0 1265.0,323.0 1265.0,368.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<polyline points="760.0,413.0 690.0,413.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<polyline points="760.0,530.0 185.0,530.0 185.0,516.0" fill="none" stroke="#4a5468" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="760.0,570.0 145.0,570.0 145.0,734.0" fill="none" stroke="#4a5468" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<polyline points="1050.0,413.0 1120.0,413.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<polyline points="845.0,644.0 845.0,689.0 545.0,689.0 545.0,734.0" fill="none" stroke="#4a5468" stroke-width="1.3" marker-start="url(#diamond)"/>
+<polyline points="905.0,644.0 905.0,734.0" fill="none" stroke="#4a5468" stroke-width="1.3" marker-start="url(#diamond)"/>
+<polyline points="1175.0,564.0 1175.0,707.0 995.0,707.0 995.0,734.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<polyline points="1410.0,413.0 1480.0,413.0" fill="none" stroke="#4a5468" stroke-width="1.3" marker-start="url(#diamond)"/>
+<polyline points="1305.0,564.0 1305.0,734.0" fill="none" stroke="#4a5468" stroke-width="1.3" marker-start="url(#diamond)"/>
+<polyline points="1050.0,800.0 1085.0,800.0 1085.0,1028.0 1120.0,1028.0" fill="none" stroke="#4a5468" stroke-width="1.3" marker-start="url(#diamond)"/>
+<polyline points="1265.0,850.0 1265.0,988.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<polyline points="1625.0,500.0 1625.0,1062.0 1410.0,1062.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<polyline points="1265.0,1136.0 1265.0,1226.0" fill="none" stroke="#4a5468" stroke-width="1.3" marker-start="url(#diamond)"/>
+<polyline points="1120.0,1284.0 1050.0,1284.0" fill="none" stroke="#4a5468" stroke-width="1.3"/>
+<rect x="40" y="50" width="290" height="164" fill="#ffffff" stroke="#6d8fc9" stroke-width="1.4"/>
+<rect x="40" y="50" width="290" height="28" fill="#e3ecfa" stroke="#6d8fc9" stroke-width="1.4"/>
+<text x="185.0" y="69" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a3a5e">Notification</text>
+<text x="50" y="96" font-size="11.5" fill="#1f2a44">- notificationId: int</text>
+<text x="50" y="112" font-size="11.5" fill="#1f2a44">- channel: NotificationChannel</text>
+<text x="50" y="128" font-size="11.5" fill="#1f2a44">- message: String</text>
+<text x="50" y="144" font-size="11.5" fill="#1f2a44">- isRead: boolean</text>
+<text x="50" y="160" font-size="11.5" fill="#1f2a44">- sentAt: DateTime</text>
+<line x1="40" y1="170" x2="330" y2="170" stroke="#6d8fc9" stroke-width="1.1"/>
+<text x="50" y="188" font-size="11.5" fill="#1f2a44">+ send(): void</text>
+<text x="50" y="204" font-size="11.5" fill="#1f2a44">+ markAsRead(): void</text>
+<rect x="400" y="50" width="290" height="132" fill="#ffffff" stroke="#6d8fc9" stroke-width="1.4"/>
+<rect x="400" y="50" width="290" height="28" fill="#e3ecfa" stroke="#6d8fc9" stroke-width="1.4"/>
+<text x="545.0" y="69" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a3a5e">Role</text>
+<text x="410" y="96" font-size="11.5" fill="#1f2a44">- roleId: int</text>
+<text x="410" y="112" font-size="11.5" fill="#1f2a44">- name: String</text>
+<text x="410" y="128" font-size="11.5" fill="#1f2a44">- permissions: String[]</text>
+<line x1="400" y1="138" x2="690" y2="138" stroke="#6d8fc9" stroke-width="1.1"/>
+<text x="410" y="156" font-size="11.5" fill="#1f2a44">+ assignTo(user: User): void</text>
+<text x="410" y="172" font-size="11.5" fill="#1f2a44">+ revokeFrom(user: User): void</text>
+<rect x="760" y="50" width="290" height="228" fill="#ffffff" stroke="#6d8fc9" stroke-width="1.4"/>
+<rect x="760" y="50" width="290" height="28" fill="#e3ecfa" stroke="#6d8fc9" stroke-width="1.4"/>
+<text x="905.0" y="69" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2a3a5e">User</text>
+<text x="770" y="96" font-size="11.5" fill="#1f2a44">- userId: int</text>
+<text x="770" y="112" font-size="11.5" fill="#1f2a44">- fullName: String</text>
+<text x="770" y="128" font-size="11.5" fill="#1f2a44">- email: String</text>
+<text x="770" y="144" font-size="11.5" fill="#1f2a44">- username: String</text>
+<text x="770" y="160" font-size="11.5" fill="#1f2a44">- passwordHash: String</text>
+<text x="770" y="176" font-size="11.5" fill="#1f2a44">- position: String</text>
+<text x="770" y="192" font-size="11.5" fill="#1f2a44">- isActive: boolean</text>
+<line x1="760" y1="202" x2="1050" y2="202" stroke="#6d8fc9" stroke-width="1.1"/>
+<text x="770" y="220" font-size="11.5" fill="#1f2a44">+ signIn(): boolean</text>
+<text x="770" y="236" font-size="11.5" fill="#1f2a44">+ signOut(): void</text>
+<text x="770" y="252" font-size="11.5" fill="#1f2a44">+ activate(): void</text>
+<text x="770" y="268" font-size="11.5" fill="#1f2a44">+ deactivate(): void</text>
+<rect x="1120" y="50" width="290" height="132" fill="#ffffff" stroke="#c9933c" stroke-width="1.4"/>
+<rect x="1120" y="50" width="290" height="28" fill="#fbe6c4" stroke="#c9933c" stroke-width="1.4"/>
+<text x="1265.0" y="69" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6b4a14">AuthenticationMethod</text>
+<text x="1130" y="96" font-size="11.5" fill="#1f2a44">- methodId: int</text>
+<text x="1130" y="112" font-size="11.5" fill="#1f2a44">- type: AuthType</text>
+<text x="1130" y="128" font-size="11.5" fill="#1f2a44">- isEnabled: boolean</text>
+<line x1="1120" y1="138" x2="1410" y2="138" stroke="#c9933c" stroke-width="1.1"/>
+<text x="1130" y="156" font-size="11.5" fill="#1f2a44">+ enable(): void</text>
+<text x="1130" y="172" font-size="11.5" fill="#1f2a44">+ disable(): void</text>
+<rect x="1480" y="50" width="290" height="132" fill="#ffffff" stroke="#c9933c" stroke-width="1.4"/>
+<rect x="1480" y="50" width="290" height="28" fill="#fbe6c4" stroke="#c9933c" stroke-width="1.4"/>
+<text x="1625.0" y="69" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6b4a14">AuditLog</text>
+<text x="1490" y="96" font-size="11.5" fill="#1f2a44">- logId: int</text>
+<text x="1490" y="112" font-size="11.5" fill="#1f2a44">- actionType: String</text>
+<text x="1490" y="128" font-size="11.5" fill="#1f2a44">- timestamp: DateTime</text>
+<text x="1490" y="144" font-size="11.5" fill="#1f2a44">- details: String</text>
+<line x1="1480" y1="154" x2="1770" y2="154" stroke="#c9933c" stroke-width="1.1"/>
+<text x="1490" y="172" font-size="11.5" fill="#1f2a44">+ search(filter: String): AuditLog[]</text>
+<rect x="40" y="368" width="290" height="148" fill="#ffffff" stroke="#c9933c" stroke-width="1.4"/>
+<rect x="40" y="368" width="290" height="28" fill="#fbe6c4" stroke="#c9933c" stroke-width="1.4"/>
+<text x="185.0" y="387" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6b4a14">AuthorityRule</text>
+<text x="50" y="414" font-size="11.5" fill="#1f2a44">- ruleId: int</text>
+<text x="50" y="430" font-size="11.5" fill="#1f2a44">- position: String</text>
+<text x="50" y="446" font-size="11.5" fill="#1f2a44">- action: String</text>
+<text x="50" y="462" font-size="11.5" fill="#1f2a44">- allowedScope: String</text>
+<line x1="40" y1="472" x2="330" y2="472" stroke="#c9933c" stroke-width="1.1"/>
+<text x="50" y="490" font-size="11.5" fill="#1f2a44">+ permits(position: String, action: String,</text>
+<text x="50" y="506" font-size="11.5" fill="#1f2a44">      scope: String): boolean</text>
+<rect x="400" y="368" width="290" height="132" fill="#ffffff" stroke="#c9933c" stroke-width="1.4"/>
+<rect x="400" y="368" width="290" height="28" fill="#fbe6c4" stroke="#c9933c" stroke-width="1.4"/>
+<text x="545.0" y="387" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6b4a14">DecisionTemplate</text>
+<text x="410" y="414" font-size="11.5" fill="#1f2a44">- templateId: int</text>
+<text x="410" y="430" font-size="11.5" fill="#1f2a44">- name: String</text>
+<text x="410" y="446" font-size="11.5" fill="#1f2a44">- requiredFields: String[]</text>
+<text x="410" y="462" font-size="11.5" fill="#1f2a44">- isActive: boolean</text>
+<line x1="400" y1="472" x2="690" y2="472" stroke="#c9933c" stroke-width="1.1"/>
+<text x="410" y="490" font-size="11.5" fill="#1f2a44">+ validate(decision: Decision): boolean</text>
+<rect x="760" y="368" width="290" height="276" fill="#ffffff" stroke="#5aa877" stroke-width="1.4"/>
+<rect x="760" y="368" width="290" height="28" fill="#d7efe0" stroke="#5aa877" stroke-width="1.4"/>
+<text x="905.0" y="387" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5a3d">Decision</text>
+<text x="770" y="414" font-size="11.5" fill="#1f2a44">- decisionId: int</text>
+<text x="770" y="430" font-size="11.5" fill="#1f2a44">- text: String</text>
+<text x="770" y="446" font-size="11.5" fill="#1f2a44">- issuingPosition: String</text>
+<text x="770" y="462" font-size="11.5" fill="#1f2a44">- scope: String</text>
+<text x="770" y="478" font-size="11.5" fill="#1f2a44">- effectiveStart: Date</text>
+<text x="770" y="494" font-size="11.5" fill="#1f2a44">- effectiveEnd: Date</text>
+<text x="770" y="510" font-size="11.5" fill="#1f2a44">- status: DecisionStatus</text>
+<text x="770" y="526" font-size="11.5" fill="#1f2a44">- submissionNotes: String</text>
+<text x="770" y="542" font-size="11.5" fill="#1f2a44">- createdAt: DateTime</text>
+<line x1="760" y1="552" x2="1050" y2="552" stroke="#5aa877" stroke-width="1.1"/>
+<text x="770" y="570" font-size="11.5" fill="#1f2a44">+ save(): void</text>
+<text x="770" y="586" font-size="11.5" fill="#1f2a44">+ analyze(): AnalysisResult</text>
+<text x="770" y="602" font-size="11.5" fill="#1f2a44">+ submit(notes: String): void</text>
+<text x="770" y="618" font-size="11.5" fill="#1f2a44">+ withdraw(): void</text>
+<text x="770" y="634" font-size="11.5" fill="#1f2a44">+ archive(): void</text>
+<rect x="1120" y="368" width="290" height="196" fill="#ffffff" stroke="#8a73bf" stroke-width="1.4"/>
+<rect x="1120" y="368" width="290" height="28" fill="#e4dcf3" stroke="#8a73bf" stroke-width="1.4"/>
+<text x="1265.0" y="387" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4b3a7a">Review</text>
+<text x="1130" y="414" font-size="11.5" fill="#1f2a44">- reviewId: int</text>
+<text x="1130" y="430" font-size="11.5" fill="#1f2a44">- claimedAt: DateTime</text>
+<text x="1130" y="446" font-size="11.5" fill="#1f2a44">- completedAt: DateTime</text>
+<text x="1130" y="462" font-size="11.5" fill="#1f2a44">- outcome: ReviewOutcome</text>
+<text x="1130" y="478" font-size="11.5" fill="#1f2a44">- justification: String</text>
+<line x1="1120" y1="488" x2="1410" y2="488" stroke="#8a73bf" stroke-width="1.1"/>
+<text x="1130" y="506" font-size="11.5" fill="#1f2a44">+ claim(reviewer: User): boolean</text>
+<text x="1130" y="522" font-size="11.5" fill="#1f2a44">+ approve(): void</text>
+<text x="1130" y="538" font-size="11.5" fill="#1f2a44">+ reject(reason: String): void</text>
+<text x="1130" y="554" font-size="11.5" fill="#1f2a44">+ returnForRevision(reason: String): void</text>
+<rect x="1480" y="368" width="290" height="132" fill="#ffffff" stroke="#8a73bf" stroke-width="1.4"/>
+<rect x="1480" y="368" width="290" height="28" fill="#e4dcf3" stroke="#8a73bf" stroke-width="1.4"/>
+<text x="1625.0" y="387" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4b3a7a">Comment</text>
+<text x="1490" y="414" font-size="11.5" fill="#1f2a44">- commentId: int</text>
+<text x="1490" y="430" font-size="11.5" fill="#1f2a44">- text: String</text>
+<text x="1490" y="446" font-size="11.5" fill="#1f2a44">- section: String</text>
+<text x="1490" y="462" font-size="11.5" fill="#1f2a44">- createdAt: DateTime</text>
+<line x1="1480" y1="472" x2="1770" y2="472" stroke="#8a73bf" stroke-width="1.1"/>
+<text x="1490" y="490" font-size="11.5" fill="#1f2a44">+ edit(text: String): void</text>
+<rect x="40" y="734" width="290" height="132" fill="#ffffff" stroke="#c9933c" stroke-width="1.4"/>
+<rect x="40" y="734" width="290" height="28" fill="#fbe6c4" stroke="#c9933c" stroke-width="1.4"/>
+<text x="185.0" y="753" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6b4a14">ValidationRule</text>
+<text x="50" y="780" font-size="11.5" fill="#1f2a44">- ruleId: int</text>
+<text x="50" y="796" font-size="11.5" fill="#1f2a44">- description: String</text>
+<text x="50" y="812" font-size="11.5" fill="#1f2a44">- condition: String</text>
+<text x="50" y="828" font-size="11.5" fill="#1f2a44">- isActive: boolean</text>
+<line x1="40" y1="838" x2="330" y2="838" stroke="#c9933c" stroke-width="1.1"/>
+<text x="50" y="856" font-size="11.5" fill="#1f2a44">+ check(decision: Decision): boolean</text>
+<rect x="400" y="734" width="290" height="164" fill="#ffffff" stroke="#5aa877" stroke-width="1.4"/>
+<rect x="400" y="734" width="290" height="28" fill="#d7efe0" stroke="#5aa877" stroke-width="1.4"/>
+<text x="545.0" y="753" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5a3d">UploadedFile</text>
+<text x="410" y="780" font-size="11.5" fill="#1f2a44">- fileId: int</text>
+<text x="410" y="796" font-size="11.5" fill="#1f2a44">- fileName: String</text>
+<text x="410" y="812" font-size="11.5" fill="#1f2a44">- format: String</text>
+<text x="410" y="828" font-size="11.5" fill="#1f2a44">- sizeKB: int</text>
+<text x="410" y="844" font-size="11.5" fill="#1f2a44">- extractedText: String</text>
+<line x1="400" y1="854" x2="690" y2="854" stroke="#5aa877" stroke-width="1.1"/>
+<text x="410" y="872" font-size="11.5" fill="#1f2a44">+ validate(): boolean</text>
+<text x="410" y="888" font-size="11.5" fill="#1f2a44">+ extractText(): String</text>
+<rect x="760" y="734" width="290" height="132" fill="#ffffff" stroke="#5aa877" stroke-width="1.4"/>
+<rect x="760" y="734" width="290" height="28" fill="#d7efe0" stroke="#5aa877" stroke-width="1.4"/>
+<text x="905.0" y="753" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5a3d">AnalysisResult</text>
+<text x="770" y="780" font-size="11.5" fill="#1f2a44">- analysisId: int</text>
+<text x="770" y="796" font-size="11.5" fill="#1f2a44">- runAt: DateTime</text>
+<text x="770" y="812" font-size="11.5" fill="#1f2a44">- summary: String</text>
+<text x="770" y="828" font-size="11.5" fill="#1f2a44">- totalIssues: int</text>
+<line x1="760" y1="838" x2="1050" y2="838" stroke="#5aa877" stroke-width="1.1"/>
+<text x="770" y="856" font-size="11.5" fill="#1f2a44">+ countByCategory(): Map&lt;IssueCategory, int&gt;</text>
+<rect x="1120" y="734" width="290" height="116" fill="#ffffff" stroke="#8a73bf" stroke-width="1.4"/>
+<rect x="1120" y="734" width="290" height="28" fill="#e4dcf3" stroke="#8a73bf" stroke-width="1.4"/>
+<text x="1265.0" y="753" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4b3a7a">IssueMark</text>
+<text x="1130" y="780" font-size="11.5" fill="#1f2a44">- markId: int</text>
+<text x="1130" y="796" font-size="11.5" fill="#1f2a44">- mark: IssueMarkType</text>
+<text x="1130" y="812" font-size="11.5" fill="#1f2a44">- reason: String</text>
+<line x1="1120" y1="822" x2="1410" y2="822" stroke="#8a73bf" stroke-width="1.1"/>
+<text x="1130" y="840" font-size="11.5" fill="#1f2a44">+ withdraw(): void</text>
+<rect x="1120" y="988" width="290" height="148" fill="#ffffff" stroke="#5aa877" stroke-width="1.4"/>
+<rect x="1120" y="988" width="290" height="28" fill="#d7efe0" stroke="#5aa877" stroke-width="1.4"/>
+<text x="1265.0" y="1007" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5a3d">Issue</text>
+<text x="1130" y="1034" font-size="11.5" fill="#1f2a44">- issueId: int</text>
+<text x="1130" y="1050" font-size="11.5" fill="#1f2a44">- category: IssueCategory</text>
+<text x="1130" y="1066" font-size="11.5" fill="#1f2a44">- explanation: String</text>
+<text x="1130" y="1082" font-size="11.5" fill="#1f2a44">- highlightedText: String</text>
+<text x="1130" y="1098" font-size="11.5" fill="#1f2a44">- uncertainty: String</text>
+<line x1="1120" y1="1108" x2="1410" y2="1108" stroke="#5aa877" stroke-width="1.1"/>
+<text x="1130" y="1126" font-size="11.5" fill="#1f2a44">+ getEvidence(): Evidence[]</text>
+<rect x="760" y="1226" width="290" height="196" fill="#ffffff" stroke="#c9933c" stroke-width="1.4"/>
+<rect x="760" y="1226" width="290" height="28" fill="#fbe6c4" stroke="#c9933c" stroke-width="1.4"/>
+<text x="905.0" y="1245" text-anchor="middle" font-size="13.5" font-weight="700" fill="#6b4a14">ReferenceDocument</text>
+<text x="770" y="1272" font-size="11.5" fill="#1f2a44">- documentId: int</text>
+<text x="770" y="1288" font-size="11.5" fill="#1f2a44">- title: String</text>
+<text x="770" y="1304" font-size="11.5" fill="#1f2a44">- type: DocumentType</text>
+<text x="770" y="1320" font-size="11.5" fill="#1f2a44">- category: String</text>
+<text x="770" y="1336" font-size="11.5" fill="#1f2a44">- language: String</text>
+<text x="770" y="1352" font-size="11.5" fill="#1f2a44">- isActive: boolean</text>
+<line x1="760" y1="1362" x2="1050" y2="1362" stroke="#c9933c" stroke-width="1.1"/>
+<text x="770" y="1380" font-size="11.5" fill="#1f2a44">+ update(): void</text>
+<text x="770" y="1396" font-size="11.5" fill="#1f2a44">+ deactivate(): void</text>
+<text x="770" y="1412" font-size="11.5" fill="#1f2a44">+ delete(): void</text>
+<rect x="1120" y="1226" width="290" height="116" fill="#ffffff" stroke="#5aa877" stroke-width="1.4"/>
+<rect x="1120" y="1226" width="290" height="28" fill="#d7efe0" stroke="#5aa877" stroke-width="1.4"/>
+<text x="1265.0" y="1245" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2d5a3d">Evidence</text>
+<text x="1130" y="1272" font-size="11.5" fill="#1f2a44">- evidenceId: int</text>
+<text x="1130" y="1288" font-size="11.5" fill="#1f2a44">- passageText: String</text>
+<text x="1130" y="1304" font-size="11.5" fill="#1f2a44">- location: String</text>
+<line x1="1120" y1="1314" x2="1410" y2="1314" stroke="#5aa877" stroke-width="1.1"/>
+<text x="1130" y="1332" font-size="11.5" fill="#1f2a44">+ getSource(): ReferenceDocument</text>
+<rect x="40" y="1512" width="230" height="200" fill="#ffffff" stroke="#8b93a3" stroke-width="1.4"/>
+<rect x="40" y="1512" width="230" height="44" fill="#eceef2" stroke="#8b93a3" stroke-width="1.4"/>
+<text x="155.0" y="1527" text-anchor="middle" font-size="11" font-style="italic" fill="#3a4150">«enumeration»</text>
+<text x="155.0" y="1547" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3a4150">DecisionStatus</text>
+<text x="50" y="1574" font-size="11.5" fill="#1f2a44">Draft</text>
+<text x="50" y="1590" font-size="11.5" fill="#1f2a44">Analyzed</text>
+<text x="50" y="1606" font-size="11.5" fill="#1f2a44">PendingReview</text>
+<text x="50" y="1622" font-size="11.5" fill="#1f2a44">UnderReview</text>
+<text x="50" y="1638" font-size="11.5" fill="#1f2a44">RevisionRequired</text>
+<text x="50" y="1654" font-size="11.5" fill="#1f2a44">Approved</text>
+<text x="50" y="1670" font-size="11.5" fill="#1f2a44">Rejected</text>
+<text x="50" y="1686" font-size="11.5" fill="#1f2a44">Withdrawn</text>
+<text x="50" y="1702" font-size="11.5" fill="#1f2a44">Archived</text>
+<rect x="292" y="1512" width="230" height="152" fill="#ffffff" stroke="#8b93a3" stroke-width="1.4"/>
+<rect x="292" y="1512" width="230" height="44" fill="#eceef2" stroke="#8b93a3" stroke-width="1.4"/>
+<text x="407.0" y="1527" text-anchor="middle" font-size="11" font-style="italic" fill="#3a4150">«enumeration»</text>
+<text x="407.0" y="1547" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3a4150">IssueCategory</text>
+<text x="302" y="1574" font-size="11.5" fill="#1f2a44">Conflict</text>
+<text x="302" y="1590" font-size="11.5" fill="#1f2a44">Compliance</text>
+<text x="302" y="1606" font-size="11.5" fill="#1f2a44">InternalInconsistency</text>
+<text x="302" y="1622" font-size="11.5" fill="#1f2a44">MissingInformation</text>
+<text x="302" y="1638" font-size="11.5" fill="#1f2a44">TemplateViolation</text>
+<text x="302" y="1654" font-size="11.5" fill="#1f2a44">AuthorityViolation</text>
+<rect x="544" y="1512" width="230" height="104" fill="#ffffff" stroke="#8b93a3" stroke-width="1.4"/>
+<rect x="544" y="1512" width="230" height="44" fill="#eceef2" stroke="#8b93a3" stroke-width="1.4"/>
+<text x="659.0" y="1527" text-anchor="middle" font-size="11" font-style="italic" fill="#3a4150">«enumeration»</text>
+<text x="659.0" y="1547" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3a4150">ReviewOutcome</text>
+<text x="554" y="1574" font-size="11.5" fill="#1f2a44">Approved</text>
+<text x="554" y="1590" font-size="11.5" fill="#1f2a44">Rejected</text>
+<text x="554" y="1606" font-size="11.5" fill="#1f2a44">ReturnedForRevision</text>
+<rect x="796" y="1512" width="230" height="88" fill="#ffffff" stroke="#8b93a3" stroke-width="1.4"/>
+<rect x="796" y="1512" width="230" height="44" fill="#eceef2" stroke="#8b93a3" stroke-width="1.4"/>
+<text x="911.0" y="1527" text-anchor="middle" font-size="11" font-style="italic" fill="#3a4150">«enumeration»</text>
+<text x="911.0" y="1547" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3a4150">IssueMarkType</text>
+<text x="806" y="1574" font-size="11.5" fill="#1f2a44">Incorrect</text>
+<text x="806" y="1590" font-size="11.5" fill="#1f2a44">NotApplicable</text>
+<rect x="1048" y="1512" width="230" height="104" fill="#ffffff" stroke="#8b93a3" stroke-width="1.4"/>
+<rect x="1048" y="1512" width="230" height="44" fill="#eceef2" stroke="#8b93a3" stroke-width="1.4"/>
+<text x="1163.0" y="1527" text-anchor="middle" font-size="11" font-style="italic" fill="#3a4150">«enumeration»</text>
+<text x="1163.0" y="1547" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3a4150">AuthType</text>
+<text x="1058" y="1574" font-size="11.5" fill="#1f2a44">EmailPassword</text>
+<text x="1058" y="1590" font-size="11.5" fill="#1f2a44">UsernamePassword</text>
+<text x="1058" y="1606" font-size="11.5" fill="#1f2a44">SSO</text>
+<rect x="1300" y="1512" width="230" height="104" fill="#ffffff" stroke="#8b93a3" stroke-width="1.4"/>
+<rect x="1300" y="1512" width="230" height="44" fill="#eceef2" stroke="#8b93a3" stroke-width="1.4"/>
+<text x="1415.0" y="1527" text-anchor="middle" font-size="11" font-style="italic" fill="#3a4150">«enumeration»</text>
+<text x="1415.0" y="1547" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3a4150">DocumentType</text>
+<text x="1310" y="1574" font-size="11.5" fill="#1f2a44">Regulation</text>
+<text x="1310" y="1590" font-size="11.5" fill="#1f2a44">Policy</text>
+<text x="1310" y="1606" font-size="11.5" fill="#1f2a44">PreviousDecision</text>
+<rect x="1552" y="1512" width="230" height="88" fill="#ffffff" stroke="#8b93a3" stroke-width="1.4"/>
+<rect x="1552" y="1512" width="230" height="44" fill="#eceef2" stroke="#8b93a3" stroke-width="1.4"/>
+<text x="1667.0" y="1527" text-anchor="middle" font-size="11" font-style="italic" fill="#3a4150">«enumeration»</text>
+<text x="1667.0" y="1547" text-anchor="middle" font-size="13.5" font-weight="700" fill="#3a4150">NotificationChannel</text>
+<text x="1562" y="1574" font-size="11.5" fill="#1f2a44">InApp</text>
+<text x="1562" y="1590" font-size="11.5" fill="#1f2a44">Email</text>
+<text x="746.0" y="181.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">*</text>
+<text x="704.0" y="181.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1..*</text>
+<text x="725.0" y="157.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">has</text>
+<text x="1085.0" y="157.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">«use»</text>
+<text x="869.0" y="40.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="199.0" y="40.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..*</text>
+<text x="520.0" y="15.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">receives</text>
+<text x="1639.0" y="40.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..*</text>
+<text x="969.0" y="40.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..1</text>
+<text x="1290.0" y="15.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">performed by</text>
+<text x="879.0" y="298.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="879.0" y="358.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..*</text>
+<text x="873.0" y="327.0" text-anchor="start" font-size="11" font-style="italic" fill="#555">authors</text>
+<text x="989.0" y="298.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="1279.0" y="358.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..*</text>
+<text x="1120.0" y="316.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">reviews</text>
+<text x="746.0" y="430.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">*</text>
+<text x="704.0" y="430.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..1</text>
+<text x="725.0" y="406.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">follows</text>
+<text x="472.5" y="523.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">«use»</text>
+<text x="452.5" y="563.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">«use»</text>
+<text x="1064.0" y="430.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="1106.0" y="430.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..*</text>
+<text x="1085.0" y="406.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">is reviewed in</text>
+<text x="859.0" y="664.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="559.0" y="724.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..1</text>
+<text x="919.0" y="664.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="919.0" y="724.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..*</text>
+<text x="1189.0" y="584.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">*</text>
+<text x="1009.0" y="724.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="1085.0" y="700.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">examines</text>
+<text x="1424.0" y="430.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="1466.0" y="430.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..*</text>
+<text x="1319.0" y="584.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="1319.0" y="724.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..*</text>
+<text x="1064.0" y="817.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="1106.0" y="1045.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..*</text>
+<text x="1279.0" y="870.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">*</text>
+<text x="1279.0" y="978.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="1273.0" y="923.0" text-anchor="start" font-size="11" font-style="italic" fill="#555">marks</text>
+<text x="1639.0" y="520.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">*</text>
+<text x="1424.0" y="1079.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..1</text>
+<text x="1633.0" y="785.0" text-anchor="start" font-size="11" font-style="italic" fill="#555">about</text>
+<text x="1279.0" y="1156.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="1279.0" y="1216.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">0..*</text>
+<text x="1106.0" y="1301.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">*</text>
+<text x="1064.0" y="1301.0" text-anchor="middle" font-size="12" font-weight="700" fill="#2b3245">1</text>
+<text x="1085.0" y="1277.0" text-anchor="middle" font-size="11" font-style="italic" fill="#555">cites</text>
+</svg>

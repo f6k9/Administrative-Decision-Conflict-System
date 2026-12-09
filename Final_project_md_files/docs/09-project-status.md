@@ -1,8 +1,10 @@
 # ITISAQ — Project Status
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 ## Completed
+
+- Completed final report Section D.1–D.2.6: added the approved requirements tables and the redrawn D.2 diagrams (use case, class, two sequence diagrams, ER, DFD Level 0 and Level 1, two flowcharts) with one explanation paragraph each to `reports/final-report.md`. Figures and editable draw.io sources are in `reports/figures/final-d2-*`. Updated FR04, FR07, FR14, and FR15 to match the confirmed design decisions.
 
 - Corrected Final Report C.4.2 in Word and Markdown and aligned FR-09 with the approved direct model analysis workflow.
 
@@ -67,6 +69,9 @@ Last updated: 2026-12-06
 - Recorded this documentation decision in `08-decisions.md`.
 
 ## Current work and next steps
+
+- Write D.2.7 Network/Hardware Design, D.3 Design Justification, the Abstract, and Sections E–G of the final report.
+- Confirm with the team which DFD and ER diagram versions are final; the Word report uses the teammate's DFD figures.
 
 - Drafted the ITISAQ Use Case Diagram and confirmed it opens in draw.io from the user's screenshot. Revised the shared viewing use case to explicitly cover review history, results, and evidence. Inspected the revised preview and verified the editable file retains three UML actors, ten use cases, and thirteen associations.
 
